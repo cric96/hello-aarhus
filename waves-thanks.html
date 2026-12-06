@@ -1,32 +1,27 @@
-<!DOCTYPE html>
-<html lang="">
-  <head>
-    <meta charset="utf-8">
-    <title></title>
-  </head>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.21/dist/vanta.waves.min.js"></script>
-<body>
-  <div id="background"> </div>
-</body>
-  <script>
-    VANTA.WAVES({
-      el: "#background",
-      color: 0x121220,
-      scale: 1.00,
-      scaleMobile: 1.00,
-      zoom: 0.65
-    })
-  </script>
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Animated waves</title>
   <style>
-
-#background {
-  height:100vh;
-}
-* {
-  margin: 0;
-}
+    body { margin: 0; background: #121220; }
+    #background { height: 100vh; }
   </style>
+</head>
+<body>
+  <div id="background" aria-hidden="true"></div>
+  <script src="vendor/three/three.r119.min.js"></script>
+  <script src="vendor/vanta/vanta.waves.min.js"></script>
+  <script>
+    if (window.VANTA && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      VANTA.WAVES({
+        el: "#background",
+        color: 0x121220,
+        scale: 1.00,
+        scaleMobile: 1.00,
+        zoom: 0.65
+      });
+    }
+  </script>
+</body>
 </html>

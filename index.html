@@ -4,20 +4,30 @@
 	<meta name="generator" content="Hugo 0.101.0" />
     <meta charset="utf-8">
 <title>Hello Aarhus!</title>
-<meta name="description" content="A presentation about my research interest and topics">
+<meta name="description" content="A research talk on cyber-physical swarms, aggregate computing and multi-agent reinforcement learning.">
 <meta name="author" content="Gianluca Aguzzi">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/reveal-js/dist/reset.css">
 <link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/reveal-js/dist/reveal.css">
-  <link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/css/custom-theme.min.1693d5a293704c5c05b991e91ba13813a73aedc6163442f5ebd61de56e8daa31.css" id="theme"><link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/highlight-js/solarized-dark.min.css">
-    
-<link rel="stylesheet" href="https://gitcdn.link/repo/DanySK/css-blur-animation/master/blur.css">
-<link href='https://fonts.googleapis.com/css?family=Roboto Mono' rel='stylesheet'>
-<link href='https://fonts.googleapis.com/css?family=Oxygen Mono' rel='stylesheet'>
-<link href='https://fonts.googleapis.com/css?family=Ubuntu Mono' rel='stylesheet'>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/css/custom-theme.min.8ce3ac8c8d75ea86e2e68e725b4e2f4bb6a13a23683616c8c580f61920e0cc46.css" id="theme"><link rel="stylesheet" href="https://cric96.github.io/hello-aarhus/highlight-js/solarized-dark.min.css">
+    <style>
+  @font-face {
+    font-family: Inter;
+    src: url('/fonts/inter/inter-latin-wght-normal.woff2') format('woff2');
+    font-weight: 100 900;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('/fonts/ibm-plex-mono/ibm-plex-mono-latin-400-normal.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+  }
+</style>
+
   </head>
   <body>
     
@@ -25,396 +35,350 @@
       <div class="slides">
   
 
-    <section><h1 class="r-fit-text" id="engineering-cyber-physical-swarms">Engineering Cyber-Physical Swarms</h1>
-<p><strong>Talk @ Aarhus Universitat</strong></p>
-<p>🎤 <em>Gianluca Aguzzi</em></p>
-<p>📧 <a href="mailto:gianluca.aguzzi@unibo.it">gianluca.aguzzi@unibo.it</a></p>
-<p>
-
-  
-
-<i class="fab  fa-fab  fa-github  fa-2 "> </i> <a href="https://github.com/cric96">@cric96</a></p>
-<p>2022-08-29</p>
+    <section data-noprocess data-shortcode-slide
+        data-background-color="#132638"
+        class="cover">
+<h1 id="engineeringbrcyber-physical-swarms">Engineering<br>cyber-physical swarms</h1>
+<p><strong>Aarhus University</strong></p>
+<p>Gianluca Aguzzi</p>
+<p class="contact"><a href="mailto:gianluca.aguzzi@unibo.it">gianluca.aguzzi@unibo.it</a><br><a href="https://github.com/cric96">@cric96</a></p>
+<p>2026-12-06</p>
 
 
 
-<aside class="notes"><p>Main points:
-a) 3 three main points, who you are, what are your main interest topics &ndash; engineering collective behaviour in large scale and dense networked systems</p>
+<aside class="notes"><p>Introduce yourself and the central topic: engineering collective behaviour in large, densely networked systems.</p>
 </aside>
 </section><section>
-<h1 id="about-me">About Me</h1>
-<p>
-
-<span class='fragment ' >
-  PhD Student @ Università di Bologna &ndash; Alma Mater Studiorum
-</span>
- <br>
-
-
-<span class='fragment ' >
-  Background on <span class='highlight'>Software Engineering</span>
-</span>
-<br>
-
-
-<span class='fragment ' >
-  <span class='accent'><strong>Main Research Interests</strong></span>
-</span>
-</p>
+<h1 id="about-me">About me</h1>
+<p>PhD student at the University of Bologna with a background in software engineering.</p>
+<h3 id="research-interests">Research interests</h3>
 <div class="container">
 <span class='fragment col' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/cas.gif" style="height:450px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption> Large Scale Distributed Systems </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/cas.gif" alt="Large-scale distributed systems" style="height: 288px; ">
+  <figcaption>Large-scale distributed systems</figcaption>
+</figure>
 </span>
 <span class='fragment col' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/collective-artificial-intellingence.gif" style="height:450px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption> Collective Artificial Intelligence </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/collective-artificial-intellingence.gif" alt="Collective artificial intelligence" style="height: 288px; ">
+  <figcaption>Collective artificial intelligence</figcaption>
+</figure>
 </span>
 </div>
 
 
 
-<aside class="notes"><p>Main points:
-a) PhD student in Bologna, background in software engineering =&gt; extend this interest in very complex system that are a) networked, =&gt; articificial &ldquo;collective&rdquo; intellingence</p>
+<aside class="notes"><p>Connect the software engineering background to collective intelligence in complex networked systems.</p>
 </aside>
 </section>
 <section data-noprocess data-shortcode-slide
         data-background-iframe="https://cric96.github.io/hello-aarhus/net.html"
-        data-preload="true"
-        data-transition="zoom">
-<h1 id="table-of-content">Table of Content</h1>
+        data-background-opacity="0.5">
+<h1 id="outline">Outline</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<h4 id="introduction-on-cyber-physical-swarms">Introduction On Cyber-Physical Swarms</h4>
-</li>  
-<li class='fragment '  style="color: #888;">
-<h4 id="aggregate-computing----in-a-nutshell">Aggregate Computing &ndash; In a nutshell</h4>
-</li>  
-<li class='fragment '  style="color: #888;">
-<h4 id="main-concept-of-multi-agent-reinforcement-learning">Main Concept of Multi-Agent (Reinforcement) Learning</h4>
+
+<ul>
+<li class="fragment">
+Cyber-physical swarms
 </li>
-<li class='fragment '  style="color: #888;">
-<h4 id="preliminary-work--research-directions">Preliminary Work &amp; Research Directions</h4>
+<li class="fragment">
+Aggregate computing
+</li>
+<li class="fragment">
+Multi-agent reinforcement learning
+</li>
+<li class="fragment">
+Preliminary work and research directions
 </li>
 
- </ul> 
+</ul>
 
 
 
 
-<aside class="notes"><p>Cyber-Physical swarms, what are they, why are important, inspirations, &hellip;
-And in particular, In my research group, we developed over the year a paradigm that is called aggregate computing &ndash; a natural way to express self-org collective behaviours</p>
+
+<aside class="notes"><p>Introduce cyber-physical swarms and their inspiration in nature. Then introduce aggregate computing as a way to express self-organising collective behaviour.</p>
 </aside>
 </section>
 
   
 
-    <section data-shortcode-section data-transition="zoom">
+    <section data-shortcode-section>
 <section data-noprocess data-shortcode-slide
-        data-background-iframe="https://cric96.github.io/hello-aarhus/boids.html"
-        data-preload="true"
-        data-transition="zoom">
-<h1 id="cyber-physical-swarm">Cyber-Physical Swarm</h1>
-<h3 class="accent"> <span class="fragment"> Swarm Behaviours </span> <span class="fragment"> 
-
-<i class="fas  fa-plus "> </i> </span> <span class="fragment"> Cyber-Physical Interaction </span> </h3>
+        data-background-iframe="https://cric96.github.io/hello-aarhus/boids.html">
+<h1 id="cyber-physical-swarms">Cyber-physical swarms</h1>
+<h3 class="accent" id="swarm-behaviour-and-cyber-physical-interaction">Swarm behaviour and cyber-physical interaction</h3>
 </section><section>
-<h1 id="context">Context</h1>
+<h1 id="what-makes-a-cyber-physical-swarm">What makes a cyber-physical swarm?</h1>
 <div class="container">
 <span class='fragment col' >
-  <h4 id="many-networked-agents">Many Networked Agents</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/network.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 id="networked-agents">Networked agents</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/network.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h4 id="cyber-physical-systems">Cyber-Physical Systems</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/cps.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 id="cyber-physical-systems">Cyber-physical systems</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/cps.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h4 id="collective-behaviour">Collective Behaviour</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/ci.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 id="collective-behaviour">Collective behaviour</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/ci.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </section><section>
-<h1 id="why-we-do-care-about-it">Why we do care about it?</h1>
+<h1 id="why-study-cyber-physical-swarms">Why study cyber-physical swarms?</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Pervasive/Ubiquitous Computing
+
+<ul>
+<li class="fragment">
+Pervasive and ubiquitous computing
 </li>
-<li class='fragment '  style="color: #888;">
-<strong><span class='accent'>Systems of today!</span></strong>
+<li class="fragment">
+Already relevant to today’s systems
 </li>
-<li class='fragment '  style="color: #888;">
-Traditional &ldquo;Approaches&rdquo; <em><span class='highlight'>need significant improvement</span></em>
+<li class="fragment">
+Conventional engineering approaches need to account for collective behaviour
 </li>
 
- </ul> 
+</ul>
+
 
 </section><section>
 <h1 id="examples">Examples</h1>
 <div class="container">
 <span class='fragment col' >
-  <h3 id="swarm-robotics">Swarm Robotics</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/swarm.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 id="swarm-robotics">Swarm robotics</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/swarm.jpg" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 id="crowd-engineering">Crowd Engineering</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/crowd.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 id="crowd-engineering">Crowd engineering</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/crowd.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 id="smart-cities">Smart Cities</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/smart-city.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 id="smart-cities">Smart cities</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/smart-city.jpg" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </section><section>
-<h1 id="how">How??</h1>
+<h1 id="engineering-goals-and-challenges">Engineering goals and challenges</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
+
+<ul>
+<li class="fragment">
 <h3 class="highlight" id="goals">Goals</h3>
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Robust Collective Behavior
+<ul>
+<li class="fragment">
+Robust collective behaviour
 </li>
-<li class='fragment '  style="color: #888;">
-Self-* Behaviours
+<li class="fragment">
+Self-organising behaviour
 </li>
-<li class='fragment '  style="color: #888;">
-Decoupling from <strong><span class='accent'>Functional</span></strong> and <strong><span class='accent'>Non-Functional</span></strong> aspects
+<li class="fragment">
+Separate functional and non-functional concerns
 </li>
- </ul> 
-<li class='fragment '  style="color: #888;">
+</ul>
+<li class="fragment">
 <h3 class="highlight" id="challenges">Challenges</h3>
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Distributed Control
+<ul>
+<li class="fragment">
+Distributed control
 </li>
-<li class='fragment '  style="color: #888;">
+<li class="fragment">
 Failures
 </li>
-<li class='fragment '  style="color: #888;">
-Global-to-local mapping
+<li class="fragment">
+Translate global goals into local rules
 </li>
-<li class='fragment '  style="color: #888;">
-Uncertanties
+<li class="fragment">
+Uncertainty
 </li>
- </ul> 
+</ul>
 
- </ul> 
+</ul>
+
 
 </section><section>
-<h1 id="inspiration-hahahugoshortcode-s7-hbhb-hahahugoshortcode-s8-hbhb">Inspiration 
-
-<i class="fas  fa-fa  fa-arrow-right  fa-2 "> </i> 
-
-<span class='fragment ' >
-  <span class='highlight'>Nature</span>
-</span>
-</h1>
+<h1 id="inspiration-from-nature">Inspiration from nature</h1>
 <div class="container">
 <span class='fragment col' >
-  <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/IpKL-URul2I" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <div class="talk-video" data-youtube-id="IpKL-URul2I">
+  <a href="https://www.youtube.com/watch?v=IpKL-URul2I" target="_blank" rel="noopener" aria-label="Play Ants" data-video-title="Ants">Play video</a>
 </div>
 <h3 id="span-classhighlightantsspan"><span class='highlight'>Ants</span></h3>
 </span>
 <span class='fragment col' >
-  <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/UNroEwFxh6I" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <div class="talk-video" data-youtube-id="UNroEwFxh6I">
+  <a href="https://www.youtube.com/watch?v=UNroEwFxh6I" target="_blank" rel="noopener" aria-label="Play Bees" data-video-title="Bees">Play video</a>
 </div>
 <h3 id="span-classhighlightbeesspan"><span class='highlight'>Bees</span></h3>
 </span>
 <span class='fragment col' >
-  <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/B6M_XgiONoo" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <div class="talk-video" data-youtube-id="B6M_XgiONoo">
+  <a href="https://www.youtube.com/watch?v=B6M_XgiONoo" target="_blank" rel="noopener" aria-label="Play Schooling fish" data-video-title="Schooling fish">Play video</a>
 </div>
-<h3 id="span-classhighlightfish-schoolspan"><span class='highlight'>Fish School</span></h3>
+<h3 id="span-classhighlightschooling-fishspan"><span class='highlight'>Schooling fish</span></h3>
 </span>
 </div>
 </section><section>
-<h1 id="engineering-artificial-swarms">Engineering &ldquo;Artificial&rdquo; Swarms</h1>
+<h1 id="engineering-artificial-swarms">Engineering artificial swarms</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
+
+<ul>
+<li class="fragment">
 <h3 class="highlight" id="model">Model</h3>
-</li> 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<strong>How can we describe the dynamics of a systems?</strong>
-</li> 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Homogenenous Behaviour
-</li> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'>Neighborhood</span> or <span class='accent'>Environment</span> based interactions
-</li> 
-<li class='fragment '  style="color: #888;">
-Proactive execution model
-</li> 
- </ul> 
- </ul> 
-<li class='fragment '  style="color: #888;">
-<h3 class="highlight" id="language-specification">Language Specification</h3>
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<strong>How can we specify a collective behaviour?</strong>
-</li> 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<strong><span class='accent'>Predicatable Emergent</span></strong> Behaviours
-</li> 
-<li class='fragment '  style="color: #888;">
-Good abstractions
-</li> 
- </ul> 
- </ul> 
-<li class='fragment '  style="color: #888;">
+<ul>
+<li class="fragment">
+<strong>How do we model system dynamics?</strong>
+</li>
+<ul>
+<li class="fragment">
+Homogeneous behaviour
+</li>
+<li class="fragment">
+Interactions with neighbours or through the environment
+</li>
+<li class="fragment">
+Proactive execution
+</li>
+</ul>
+</ul>
+<li class="fragment">
+<h3 class="highlight" id="programming-abstractions">Programming abstractions</h3>
+</li>
+<ul>
+<li class="fragment">
+<strong>How do we specify collective behaviour?</strong>
+</li>
+<ul>
+<li class="fragment">
+Predictable emergent behaviour
+</li>
+<li class="fragment">
+Composable abstractions
+</li>
+</ul>
+</ul>
+<li class="fragment">
 <h3 class="highlight" id="simulation">Simulation</h3>
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<strong>How can we verify our collective programs?</strong>
-</li> 
- </ul> 
+<ul>
+<li class="fragment">
+<strong>How do we verify collective programs?</strong>
+</li>
+</ul>
 
- </ul> 
+</ul>
+
 
 </section>
 </section>
-    <section data-shortcode-section data-transition="zoom">
+    <section data-shortcode-section>
 <section data-noprocess data-shortcode-slide
-        data-background-color="black"
+        data-background-color="#132638"
         data-background-iframe="https://cric96.github.io/hello-aarhus/waves.html"
-        data-preload="true"
-        data-transition="zoom">
-<h1 class="white-text" id="aggregate-computing">Aggregate Computing</h1>
-<h4 class="accent" id="programming-the-aggregate">Programming the Aggregate!</h4>
+        data-background-opacity="0.72">
+<h1 id="aggregate-computing">Aggregate computing</h1>
+<h3 id="programming-collective-behaviour">Programming collective behaviour</h3>
 </section><section>
-<h1 id="super-condensed-overview">Super-Condensed Overview</h1>
-<p><strong><span class='highlight'>Aggregate Computing</span></strong> 
-
-<i class="fas  fa-fa  fa-arrow-right  fa-2 "> </i> A <span class='accent'>top-down</span> <em><span class='highlight'>global to local</span></em> <span class='accent'>functional</span> programming approach to express <span class='accent'>self-organising</span> collective behaviours</p>
+<h1 id="aggregate-computing-at-a-glance">Aggregate computing at a glance</h1>
+<p>Aggregate computing uses functional programs to express self-organising collective behaviour in terms of local interactions.</p>
 <div class="container">
 <span class='fragment col' >
-  <h3 class="accent" id="computational-field">Computational Field</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/ac.png" style="height:450px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 class="accent" id="computational-fields">Computational fields</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/ac.png" alt="" style="height: 252px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 class="accent" id="field-calculus">Field Calculus</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/high-level-examples.png" style="height:450px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 class="accent" id="field-calculus">Field calculus</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/high-level-examples.png" alt="" style="height: 252px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 class="accent" id="composable-api">Composable API</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/full-stack.png" style="height:450px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 class="accent" id="composable-apis">Composable APIs</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/full-stack.png" alt="" style="height: 252px; ">
+</figure>
 </span>
 </div>
-<p><strong>Reference:</strong> J. Beal et al, <span class='accent'>Aggregate Programming for the Internet of Things</span></p>
+<p class="reference">J. Beal et al., <cite>Aggregate Programming for the Internet of Things</cite></p>
 </section><section>
 <h1 id="computational-fields">Computational fields</h1>
-<p>Distributed space-time data structure <span class='accent'>$ \phi: D \rightarrow V $</span>
+<p>A distributed data structure over space and time, <math><mi>ϕ</mi><mo>:</mo><mi>D</mi><mo>→</mo><mi>V</mi></math>.
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'>E</span>: a triple <span class='accent'>$\langle\delta, t, p\rangle$</span> – device <span class='accent'>$\delta$</span>, <span class='highlight'><strong>firing</strong></span> at time <span class='accent'>$t$</span> in position <span class='accent'>$p$</span>
-</li>  
-<li class='fragment '  style="color: #888;">
-<span class='accent'>Event domains D</span>: a coherent set of events (devices cannot move too fast)
-</li>  
-<li class='fragment '  style="color: #888;">
-<span class='accent'>field values V</span>: any data values
+
+<ul>
+<li class="fragment">
+An event <math><mo>⟨</mo><mi>δ</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>p</mi><mo>⟩</mo></math> records device <math><mi>δ</mi></math> firing at time <math><mi>t</mi></math> and position <math><mi>p</mi></math>.
+</li>
+<li class="fragment">
+<strong>Event domain</strong> <math><mi>D</mi></math> represents a coherent set of events, with bounded device motion.
+</li>
+<li class="fragment">
+<strong>Field values</strong> <math><mi>V</mi></math> can represent any data type.
 </li>
 
- </ul> 
+</ul>
+
 </p>
 <div class="container">
 <span class='fragment col' >
   <h3 id="constant">Constant</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/constant.png" style="height:180px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/constant.png" alt="" style="height: 180px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 id="input-sensors">Input (Sensors)</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/sensor.png" style="height:180px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 id="sensor-inputs">Sensor inputs</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/sensor.png" alt="" style="height: 180px; ">
+</figure>
 </span>
 <span class='fragment col' >
-  <h3 id="actuations">Actuations</h3>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/actuation.png" style="height:180px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h3 id="actuator-outputs">Actuator outputs</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/actuation.png" alt="" style="height: 180px; ">
+</figure>
 </span>
 </div>
 </section><section>
-<h1 id="main-constructs">Main Constructs</h1>
-<h2 class="accent" id="field-calculus">Field calculus</h2>
-
-
-<span class='fragment ' >
-  <strong><span class='highlight'>Conceptually</span></strong>: $ \phi \rightarrow \phi$
-</span>
-
+<h1 id="field-calculus-constructs">Field calculus constructs</h1>
+<p>Each construct transforms a computational field.</p>
 <div class="container">
 <span class='fragment col' >
-  <p><strong>Field Evolution</strong></p>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/rep.gif" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <p><strong>Field evolution</strong></p>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/rep.gif" alt="" style="height: 270px; ">
+</figure>
 <div class="highlight"><pre tabindex="0" style="color:#93a1a1;background-color:#002b36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="nohighlight" data-noescape><span style="display:flex;"><span><span style="color:#719e07">def</span> rep<span style="color:#719e07">[</span><span style="color:#dc322f">X</span><span style="color:#719e07">](</span>init<span style="color:#719e07">:</span> <span style="color:#719e07">=&gt;</span> X<span style="color:#719e07">)(</span>evolution<span style="color:#719e07">:</span> <span style="color:#dc322f">X</span> <span style="color:#719e07">=&gt;</span> X<span style="color:#719e07">)</span><span style="color:#719e07">:</span> <span style="color:#dc322f">X</span>
 </span></span></code></pre></div>
 </span>
 <span class='fragment col' >
-  <p><strong>Neighbourhood Interaction</strong></p>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/nbr-foldhood.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <p><strong>Neighbourhood interaction</strong></p>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/nbr-foldhood.png" alt="" style="height: 270px; ">
+</figure>
 <div class="highlight"><pre tabindex="0" style="color:#93a1a1;background-color:#002b36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="nohighlight" data-noescape><span style="display:flex;"><span><span style="color:#719e07">def</span> nbr<span style="color:#719e07">[</span><span style="color:#dc322f">X</span><span style="color:#719e07">](</span>query<span style="color:#719e07">:</span> <span style="color:#719e07">=&gt;</span> X<span style="color:#719e07">)</span><span style="color:#719e07">:</span> <span style="color:#dc322f">X</span>
 </span></span><span style="display:flex;"><span><span style="color:#719e07">def</span> foldhood<span style="color:#719e07">[</span><span style="color:#dc322f">X</span><span style="color:#719e07">]</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#719e07">(</span>init<span style="color:#719e07">:</span> <span style="color:#719e07">=&gt;</span> X<span style="color:#719e07">)</span>
@@ -423,11 +387,10 @@ Good abstractions
 </span></span></code></pre></div>
 </span>
 <span class='fragment col' >
-  <p><strong>Domain Partition</strong></p>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/branch.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <p><strong>Domain partitioning</strong></p>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/branch.png" alt="" style="height: 270px; ">
+</figure>
 <div class="highlight"><pre tabindex="0" style="color:#93a1a1;background-color:#002b36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="nohighlight" data-noescape><span style="display:flex;"><span><span style="color:#719e07">def</span> branch<span style="color:#719e07">[</span><span style="color:#dc322f">X</span><span style="color:#719e07">]</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#719e07">(</span>condition<span style="color:#719e07">:</span> <span style="color:#dc322f">Boolean</span><span style="color:#719e07">)</span>
 </span></span><span style="display:flex;"><span>  <span style="color:#719e07">(</span>th<span style="color:#719e07">:</span> <span style="color:#719e07">=&gt;</span> X<span style="color:#719e07">)</span>
@@ -438,785 +401,702 @@ Good abstractions
 
 
 <span class='fragment ' >
-  <p><i class="fas  fa-thumbs-up "> </i>  <span class='accent'><strong>Space-time Universal</strong></span></p>
-
-</span>
-
-
-
-<span class='fragment ' >
-  <p><i class="fas  fa-thumbs-up "> </i>  <span class='accent'><strong>Global interpretation</strong></span></p>
-
+  Space-time universality and a global interpretation of local computation
 </span>
 
 </section><section>
-<h1 id="execution-model">Execution Model</h1>
-<p>Proactive and Periodioc execution of <strong><span class='accent'>rounds</span></strong></p>
+<h1 id="execution-model">Execution model</h1>
+<p>Devices repeatedly execute local <strong>rounds</strong>.</p>
 <div class="container">
 <div class="col ">
- <ol class=> 
-<li class='fragment fade-in' data-fragment-index='0' style="color: #888;">
-<h4 class="highlight" id="context-acquisition">Context Acquisition</h4>
+<ol>
+<li class="fragment fade-in" data-fragment-index="0">
+<h4 class="highlight" id="read-the-context">Read the context</h4>
 <ul>
-<li>Sensors Data</li>
-<li>Neighbourhood Information</li>
+<li>Sensor readings</li>
+<li>Neighbour messages</li>
 </ul>
 </li>
-<li class='fragment fade-in' data-fragment-index='1' style="color: #888;">
-<h4 class="highlight" id="program-evaluation">Program Evaluation</h4>
+<li class="fragment fade-in" data-fragment-index="1">
+<h4 class="highlight" id="evaluate-the-program">Evaluate the program</h4>
 <ul>
-<li><strong>Export</strong> Generation</li>
+<li>Produce an <strong>export</strong></li>
 </ul>
 </li>
-<li class='fragment fade-in' data-fragment-index='2' style="color: #888;">
-<h4 class="highlight" id="context-action">Context Action</h4>
+<li class="fragment fade-in" data-fragment-index="2">
+<h4 class="highlight" id="act-and-communicate">Act and communicate</h4>
 <ul>
-<li><strong>Export</strong> Sharing</li>
-<li>Actuations</li>
+<li>Share the <strong>export</strong></li>
+<li>Actuator outputs</li>
 </ul>
 </li>
- </ol> 
+</ol>
 </div>
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/execution-steps-0.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/execution-steps-0.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/execution-steps-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/execution-steps-1.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/execution-steps-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/execution-steps-2.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </div>
 </section><section>
-<h1 class="r-fit-text" id="what-can-we-do-with-aggregate-computing">What can we do with Aggregate Computing?</h1>
-<h2 class="accent" id="collective-pattern">Collective pattern</h2>
+<h1 id="collective-patterns">Collective patterns</h1>
 <div class="container">
 <span class='fragment col' >
   <h4 id="gradient-cast">Gradient Cast</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/network-downstream2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-<p>Broadcast information from <em>sink</em> nodes</p>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/network-downstream2.png" alt="" style="height: 270px; ">
+</figure>
+<p>Broadcast information from source nodes</p>
 </span>
 <span class='fragment col' >
   <h4 id="data-collection">Data collection</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/network-upstream.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-<p>Collect data into <em>sink</em> nodes</p>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/network-upstream.png" alt="" style="height: 270px; ">
+</figure>
+<p>Collect data at sink nodes</p>
 </span>
 <span class='fragment col' >
-  <h4 id="sparse-choice">Sparse Choice</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/network-candidates.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 id="sparse-choice">Sparse choice</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/network-candidates.png" alt="" style="height: 270px; ">
+</figure>
 <p>Distributed leader election</p>
 </span>
 </div>
 
 
 <span class='fragment ' >
-  <p><i class="fas  fa-thumbs-up "> </i>  <span class='accent'><strong>Self-organising blocks</strong></span></p>
-
+  Self-organising building blocks
 </span>
 
 </section><section>
-<h1 class="r-fit-text" id="what-can-we-do-with-aggregate-computing-1">What can we do with Aggregate Computing?</h1>
-<h2 class="accent" id="relevant-examples">Relevant examples</h2>
+<h1 id="aggregate-computing-in-practice">Aggregate computing in practice</h1>
 <div class="container">
 <span class='fragment col' >
-  <h4 id="crowd-engineering">Crowd Engineering</h4>
-<p><span class='highlight'>High-Level API</span></p>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/606ObQwQuaE" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <h4 id="crowd-engineering">Crowd engineering</h4>
+<p><span class='highlight'>High-level API</span></p>
+<div class="talk-video" data-youtube-id="606ObQwQuaE">
+  <a href="https://www.youtube.com/watch?v=606ObQwQuaE" target="_blank" rel="noopener" aria-label="Play Crowd engineering" data-video-title="Crowd engineering">Play video</a>
 </div>
 </span>
 <span class='fragment col' >
-  <h4 id="distributed-resilient-sensing">Distributed Resilient Sensing</h4>
+  <h4 id="resilient-distributed-sensing">Resilient distributed sensing</h4>
 <p><span class='highlight'>SCR pattern</span></p>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/1RzAwaGKspg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+<div class="talk-video" data-youtube-id="1RzAwaGKspg">
+  <a href="https://www.youtube.com/watch?v=1RzAwaGKspg" target="_blank" rel="noopener" aria-label="Play Resilient distributed sensing" data-video-title="Resilient distributed sensing">Play video</a>
 </div>
 </span>
 <span class='fragment col' >
-  <h4 id="concurrent-activities">Concurrent Activities</h4>
-<p><span class='highlight'>Aggregate Processess</span></p>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/nWLaglM0EkY" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+  <h4 id="concurrent-activities">Concurrent activities</h4>
+<p><span class='highlight'>Aggregate processes</span></p>
+<div class="talk-video" data-youtube-id="nWLaglM0EkY">
+  <a href="https://www.youtube.com/watch?v=nWLaglM0EkY" target="_blank" rel="noopener" aria-label="Play Concurrent activities" data-video-title="Concurrent activities">Play video</a>
 </div>
 </span>
 </div>
 </section><section>
-<h1 id="why-aggregate-computing">Why Aggregate Computing?</h1>
+<h1 id="tools-and-guarantees">Tools and guarantees</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>Is practical!</strong></span>
-</li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Programming Languages: <a href="https://scafi.github.io/">ScaFi</a>, <a href="http://protelis.github.io/">Protelis</a>, <a href="https://fcpp.github.io/">FCPP</a>
-</li>
-<li class='fragment '  style="color: #888;">
-Simulation Framework: <a href="http://alchemistsimulator.github.io/">Alchemist</a>
-</li>
-<li class='fragment '  style="color: #888;">
-Fast prototyping: <a href="https://scafi.github.io/web">Playground</a>
-</li>
- </ul> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>Relevant properties have been proven!</strong></span>
-</li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<a href="https://ieeexplore.ieee.org/document/7306598">Self-stabilization</a>
-</li>
-<li class='fragment '  style="color: #888;">
-<a href="https://link-springer-com.ezproxy.unibo.it/chapter/10.1007/978-3-319-92408-3_1">Time-space universality</a>
-</li>
-<li class='fragment '  style="color: #888;">
-<a href="https://ieeexplore.ieee.org/abstract/document/7774387/">Eventual Consistency</a>
-</li>
- </ul> 
 
- </ul> 
+<ul>
+<li class="fragment">
+<strong>Tools for implementation and prototyping</strong>
+</li>
+<ul>
+<li class="fragment">
+Programming languages: <a href="https://scafi.github.io/">ScaFi</a>, <a href="http://protelis.github.io/">Protelis</a>, <a href="https://fcpp.github.io/">FCPP</a>
+</li>
+<li class="fragment">
+Simulation: <a href="http://alchemistsimulator.github.io/">Alchemist</a>
+</li>
+<li class="fragment">
+Rapid prototyping: <a href="https://scafi.github.io/web">Playground</a>
+</li>
+</ul>
+<li class="fragment">
+<strong>Formal results</strong>
+</li>
+<ul>
+<li class="fragment">
+<a href="https://ieeexplore.ieee.org/document/7306598">Self-stabilisation</a>
+</li>
+<li class="fragment">
+<a href="https://link.springer.com/chapter/10.1007/978-3-319-92408-3_1">Time-space universality</a>
+</li>
+<li class="fragment">
+<a href="https://ieeexplore.ieee.org/abstract/document/7774387/">Eventual consistency</a>
+</li>
+</ul>
+
+</ul>
+
 
 </section>
 </section>
-    <section><section data-shortcode-section data-transition="zoom">
-<h1 id="research-directions">Research Directions</h1>
-<h2 class="accent" id="reality-gap">Reality Gap</h2>
+    <section><section data-shortcode-section>
+<h1 id="research-directions">Research directions</h1>
+<h2 class="accent" id="the-reality-gap">The reality gap</h2>
 <div class="container">
 <div class="col ">
- <ul class=no-bullet> 
-<li class='fragment fade-in' data-fragment-index='0' style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Current status: good abstractions &amp; building blocks
+<ul class="no-bullet">
+<li class="fragment fade-in" data-fragment-index="0">
+Existing abstractions and reusable building blocks
 </li>
-<li class='fragment fade-in' data-fragment-index='1' style="color: #888;">
-<span class="bad"><i class="fas  fa-thumbs-down "> </i></span> Prototypical Idea for High-Level API for Swarms Behaviours
+<li class="fragment fade-in" data-fragment-index="1">
+A prototype high-level API for swarm behaviour
 </li>
-<li class='fragment fade-in' data-fragment-index='2' style="color: #888;">
-<span class="bad"><i class="fas  fa-thumbs-down "> </i></span> Engineering a flexible middleware is hard
+<li class="fragment fade-in" data-fragment-index="2">
+Flexible middleware remains an engineering challenge
 </li>
-<li class='fragment fade-in' data-fragment-index='3' style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Machine Learning could improve the entire stack!
+<li class="fragment fade-in" data-fragment-index="3">
+Machine learning could support multiple layers of the stack
 </li>
- </ul> 
+</ul>
 </div>
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/current-status-0.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/current-status-0.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/current-status-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/current-status-1.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/current-status-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/current-status-2.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='3'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/current-status-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/current-status-3.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </div>
 </section><section>
-<h1 id="research-directions-1">Research Directions</h1>
-<h2 class="accent" id="middleware-status">Middleware Status</h2>
+<h1 id="research-directions-1">Research directions</h1>
+<h2 class="accent" id="middleware-capabilities">Middleware capabilities</h2>
 <div class="container">
 <div class="col ">
- <ul class=no-bullet> 
-<li class='fragment fade-in' data-fragment-index='1' style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Well-known execution strategy for Aggregate programs
+<ul class="no-bullet">
+<li class="fragment fade-in" data-fragment-index="1">
+An established execution model for aggregate programs
 </li>
-<li class='fragment fade-in' data-fragment-index='2' style="color: #888;">
-<span class="bad"><i class="fas  fa-thumbs-down "> </i></span> Lack of Monitoring, Scheduling, Communication modules
+<li class="fragment fade-in" data-fragment-index="2">
+Gaps in monitoring, scheduling and communication modules
 </li>
-<li class='fragment fade-in' data-fragment-index='3' style="color: #888;">
-<span class="bad"><i class="fas  fa-thumbs-down "> </i></span> Limited IT network supported
+<li class="fragment fade-in" data-fragment-index="3">
+Support for a limited range of networks
 </li>
- </ul> 
+</ul>
 </div>
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/middleware-0.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/middleware-0.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/middleware-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/middleware-1.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/middleware-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/middleware-2.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='3'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/middleware-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/middleware-3.png" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </div>
 </section><section>
-<h1 id="research-directions-2">Research Directions</h1>
-<h2 class="accent" id="machine-learning-roadmap">Machine Learning Roadmap</h2>
-<p>
+<h1 id="research-directions-2">Research directions</h1>
+<h2 class="accent" id="machine-learning-roadmap">Machine learning roadmap</h2>
+
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/roadmap-step-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/roadmap-step-1.png" alt="" style="height: 306px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/roadmap-step-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/roadmap-step-2.png" alt="" style="height: 306px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/roadmap-step-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/roadmap-step-3.png" alt="" style="height: 306px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='3'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/roadmap-step-4.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/roadmap-step-4.png" alt="" style="height: 306px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='4'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/roadmap-step-5.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/roadmap-step-5.png" alt="" style="height: 306px; ">
+</figure>
 </span>
 
 </div>
+<h3 class="highlight" id="goals">Goals</h3>
 
 
-<span class='fragment fade-in' >
-  <h3 class="highlight" id="why">Why?</h3>
- <ul class=no-bullet> 
-<li class='fragment '  style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Improve <strong><span class='accent'>adaptability</span></strong>
+
+<ul class="no-bullet">
+<li class="fragment">
+Adapt to changing conditions
 </li>
-<li class='fragment '  style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Improve <strong><span class='accent'>efficiency &amp; efficacy</span></strong>
+<li class="fragment">
+Improve efficiency and effectiveness
 </li>
-<li class='fragment '  style="color: #888;">
-<span class="ok"><i class="fas  fa-thumbs-up "> </i></span> Mixed-approach, let machine learn the <strong><span class='accent'>unknown</span></strong>
+<li class="fragment">
+Combine explicit program structure with learned behaviour
 </li>
- </ul> 
+
+</ul>
+
+
 </section><section>
-<h1 id="broad-impact">Broad Impact</h1>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Engineering <strong><span class='accent'>Collective Intelligence</span></strong>
-</li>
-<li class='fragment '  style="color: #888;">
-<strong><span class='accent'>Green</span></strong> Computing
-</li>
-<li class='fragment '  style="color: #888;">
-<strong><span class='accent'>Multi-Agent</span></strong> Reinforcement Learning
-</li>
-<li class='fragment '  style="color: #888;">
-<strong><span class='accent'>Hybrid</span></strong> Programming Paradigm
-</li>
- </ul> 
-</section>
+<h1 id="broader-applications">Broader applications</h1>
 
-</span>
-</p>
+
+
+<ul>
+<li class="fragment">
+Engineering collective intelligence
+</li>
+<li class="fragment">
+Energy-efficient computing
+</li>
+<li class="fragment">
+Multi-agent reinforcement learning
+</li>
+<li class="fragment">
+Hybrid programming and learning
+</li>
+
+</ul>
+
+
 </section>
-    <section data-shortcode-section data-transition="zoom">
+</section>
+    <section data-shortcode-section>
 <section data-noprocess data-shortcode-slide
+        data-background-color="#132638"
         data-background-image="https://cric96.github.io/hello-aarhus/background-marl.jpg"
-        data-background-opacity="0.3"
-        data-preload="true">
-<h1 class="r-fit-text" id="multi-agent-reinforcement-learning">Multi-Agent Reinforcement Learning</h1>
-<h2 class="accent" id="overview">Overview</h2>
+        data-background-opacity="0.22">
+<h1 id="multi-agent-reinforcement-learning">Multi-agent reinforcement learning</h1>
 </section><section>
-<h2 id="reinforcement-learning">Reinforcement Learning</h2>
-<p>
+<h1 id="reinforcement-learning">Reinforcement learning</h1>
+
 <div class="col r-stack">
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/rl-1.png" alt="" style="height: 261px; ">
+</figure>
 <span class='fragment ' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/rl-1.png" style="height:315px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/rl-2.png" alt="" style="height: 261px; ">
+</figure>
 </span>
 <span class='fragment ' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/rl-2.png" style="height:315px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-<span class='fragment ' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/rl-3.png" style="height:315px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/rl-3.png" alt="" style="height: 261px; ">
+</figure>
 </span>
 
 </div>
-
-
-<span class='fragment ' data-fragment-index='3'>
-  <p><strong>Simple</strong>, but <strong>flexible</strong> and <span class='accent'><strong>extremely powerful</strong></span></p>
-
-</span>
-</p>
 <div class="container">
-<span class='fragment col' data-fragment-index='4'>
-  <h4 id="dqn-in-atari">DQN in Atari</h4>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/TmPfTpjtdgg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
+<span class='fragment col' data-fragment-index='2'>
+  <h4 id="dqn-on-atari">DQN on Atari</h4>
+<div class="talk-video" data-youtube-id="TmPfTpjtdgg">
+  <a href="https://www.youtube.com/watch?v=TmPfTpjtdgg" target="_blank" rel="noopener" aria-label="Play DQN on Atari" data-video-title="DQN on Atari">Play video</a>
 </div>
-</span>
-<span class='fragment col' data-fragment-index='5'>
-  <h4 id="alpha-zero">Alpha Zero</h4>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/7L2sUGcOgh0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
-</div>
-</span>
-<span class='fragment col' data-fragment-index='6'>
-  <h4 id="hike-and-seek">Hike And Seek</h4>
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
-  <iframe src="https://www.youtube.com/embed/kopoLzvh5jY" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" allowfullscreen title="YouTube Video"></iframe>
-</div>
-</span>
-</div>
-</section><section>
-<h1 id="from-single-agent-to-multi-agent">From Single-Agent To Multi-Agent</h1>
-<p><span class='accent'>Multiple agents learn together the best policy that maximises a long-term reward signal.</span></p>
-<div class="container">
-<span class='fragment col' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/single-agent.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-<span class='fragment col' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/multi-agent.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-</div>
-</section><section>
-<h1 id="multi-agent-tasks">Multi-Agent Tasks</h1>
-<div class="container">
-<span class='fragment col' data-fragment-index='0'>
-  <div class="col r-stack">
-<span class='fragment ' data-fragment-index='0'>
-  <h3 class="highlight" id="cooperative">Cooperative</h3>
-</span>
-<span class='fragment ' data-fragment-index='3'>
-  <h3 class="accent" id="cooperative">Cooperative</h3>
-</span>
-</div>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/cooperative.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-<span class='fragment col' data-fragment-index='1'>
-  <div class="col ">
-<h3 class="highlight" id="competitive">Competitive</h3>
-</div>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/competitive.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
 </span>
 <span class='fragment col' data-fragment-index='2'>
-  <div class="col ">
-<h3 class="highlight" id="mixed">Mixed</h3>
+  <h4 id="alphazero">AlphaZero</h4>
+<div class="talk-video" data-youtube-id="7L2sUGcOgh0">
+  <a href="https://www.youtube.com/watch?v=7L2sUGcOgh0" target="_blank" rel="noopener" aria-label="Play AlphaZero" data-video-title="AlphaZero">Play video</a>
 </div>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/mixed.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-</div>
-</section><section>
-<h1 id="cooperative-task">Cooperative Task</h1>
-<div class="container">
-<span class='fragment col' data-fragment-index='0'>
-  <div class="col r-stack">
-<p><span class='fragment ' data-fragment-index='0'><h3 id="homogenous">Homogenous</h3>
-</span>
-<span class='fragment ' data-fragment-index='6'><h3 class="accent" id="homogenous">Homogenous</h3>
-</span></p>
-</div>
- <ul class=> 
-<li class='fragment fade-in' data-fragment-index='2' style="color: #888;">
-each agent has the <span class='accent'>same</span> <strong>capabilities</strong>
-</li>
-<li class='fragment fade-in' data-fragment-index='3' style="color: #888;">
-<strong><span class='accent'>goal</span></strong>: find the same policy that maximise the collective good
-</li>
-<li class='fragment fade-in' data-fragment-index='6' style="color: #888;">
-typical choice for swarm-like systems
-</li>
- </ul> 
-</span>
-<span class='fragment col' data-fragment-index='1'>
-  <h3 id="heterogeneous">Heterogeneous</h3>
-<li class='fragment fade-in' data-fragment-index='4' style="color: #888;">
-each agent could have <span class='accent'>different</span> <strong>capabilities</strong>
-</li>
-<li class='fragment fade-in' data-fragment-index='5' style="color: #888;">
-<strong><span class='accent'>goal</span></strong>: maximise each policy to maximise the collective good
-</li>
-</span>
-</div>
-</section><section>
-<h1 id="learning-settings">Learning Settings</h1>
-<div class="container">
-<span class='fragment col' data-fragment-index='0'>
-  <h4 class="highlight" id="centralised-training-centralised-execution">Centralised Training Centralised Execution</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/learning-scheme-clce.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-</span>
-<span class='fragment col' data-fragment-index='1'>
-  <h4 class="highlight" id="decentralised-training-decentralised-execution">Decentralised Training Decentralised Execution</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/learning-scheme-dtde.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
 </span>
 <span class='fragment col' data-fragment-index='2'>
-  <h4 class="highlight" id="centralised-training-decentralised-execution">Centralised Training Decentralised Execution </h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/learning-scheme-ctde.jpg" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 id="hide-and-seek">Hide-and-seek</h4>
+<div class="talk-video" data-youtube-id="kopoLzvh5jY">
+  <a href="https://www.youtube.com/watch?v=kopoLzvh5jY" target="_blank" rel="noopener" aria-label="Play Hide-and-seek" data-video-title="Hide-and-seek">Play video</a>
+</div>
+</span>
+</div>
+</section><section>
+<h1 id="single-agent-and-multi-agent-learning">Single-agent and multi-agent learning</h1>
+<p>Multiple agents learn policies to maximise long-term rewards while interacting in a shared environment.</p>
+<div class="container">
+<div class="col ">
+<h4 id="single-agent">Single agent</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/single-agent.png" alt="" style="height: 270px; ">
+</figure>
+</div>
+<span class='fragment col' >
+  <h4 id="multiple-agents">Multiple agents</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/multi-agent.png" alt="" style="height: 270px; ">
+</figure>
+</span>
+</div>
+</section><section>
+<h1 id="multi-agent-tasks">Multi-agent tasks</h1>
+<div class="container">
+<span class='fragment col' >
+  <h3 id="cooperative">Cooperative</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/cooperative.jpg" alt="" style="height: 270px; ">
+</figure>
+</span>
+<span class='fragment col' >
+  <h3 id="competitive">Competitive</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/competitive.jpg" alt="" style="height: 270px; ">
+</figure>
+</span>
+<span class='fragment col' >
+  <h3 id="mixed">Mixed</h3>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/mixed.jpg" alt="" style="height: 270px; ">
+</figure>
+</span>
+</div>
+</section><section>
+<h1 id="cooperative-tasks">Cooperative tasks</h1>
+<div class="container">
+<div class="col ">
+<h3 id="homogeneous-agents">Homogeneous agents</h3>
+<ul>
+<li>Agents have the same capabilities and can share a policy.</li>
+<li>Policy sharing is common in swarm-like systems.</li>
+</ul>
+</div>
+<span class='fragment col' >
+  <h3 id="heterogeneous-agents">Heterogeneous agents</h3>
+<ul>
+<li>Agents can have different capabilities and policies.</li>
+<li>Their policies serve a shared objective.</li>
+</ul>
+</span>
+</div>
+</section><section>
+<h1 id="training-and-execution">Training and execution</h1>
+<div class="container">
+<span class='fragment col' >
+  <h4 id="centralised-training-and-execution">Centralised training and execution</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/learning-scheme-clce.jpg" alt="" style="height: 270px; ">
+</figure>
+</span>
+<span class='fragment col' >
+  <h4 id="decentralised-training-and-execution">Decentralised training and execution</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/learning-scheme-dtde.jpg" alt="" style="height: 270px; ">
+</figure>
+</span>
+<span class='fragment col' >
+  <h4 id="centralised-training-decentralised-execution">Centralised training, decentralised execution</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/learning-scheme-ctde.jpg" alt="" style="height: 270px; ">
+</figure>
 </span>
 </div>
 </section>
 </section>
-    <section><section data-shortcode-section data-transition="zoom">
-<h1 id="collective-program-sketching">Collective Program Sketching</h1>
-<h3 class="accent" id="aggregate-computing-hahahugoshortcode-s1-hbhb-hysteretic-q-learning">Aggregate Computing 
-
-  
-
-<i class="fa-solid  fa-solid  fa-plus "> </i> (Hysteretic) Q-Learning</h3>
-<p><strong>Reference:</strong> G. Aguzzi et al, <span class='accent'>Towards Reinforcement Learning-based Aggregate Computing</span></p>
+    <section><section data-shortcode-section>
+<h1 id="collective-program-sketching">Collective program sketching</h1>
+<h3 class="accent" id="aggregate-computing-with-hysteretic-q-learning">Aggregate computing with hysteretic Q-learning</h3>
+<p class="reference">G. Aguzzi et al., <cite>Towards Reinforcement Learning-based Aggregate Computing</cite></p>
 </section><section>
-<h2 class="accent" id="high-level-idea">High-Level idea</h2>
+<h1 id="learning-the-missing-behaviour">Learning the missing behaviour</h1>
 <div class="container">
 <span class='fragment ' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/synthesis-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-<h4 id="aggregate-program">Aggregate Program</h4>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/synthesis-1.png" alt="" style="height: 270px; ">
+</figure>
+<h4 id="aggregate-program">Aggregate program</h4>
 </span>
 <span class='fragment ' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/synthesis-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-<h4 id="system-dynamic-specific-part-span-classaccentholespan">System-Dynamic Specific Part <span class='accent'>(Hole)</span></h4>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/synthesis-2.png" alt="" style="height: 270px; ">
+</figure>
+<h4 id="leave-environment-dependent-behaviour-unspecified">Leave environment-dependent behaviour unspecified</h4>
 </span>
 <span class='fragment ' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/synthesis-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
-<h4 id="fill-the-hole-through-span-classaccentexperiencespan">Fill the Hole through <span class='accent'>Experience</span></h4>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/synthesis-3.png" alt="" style="height: 270px; ">
+</figure>
+<h4 id="learn-that-behaviour-from-experience">Learn that behaviour from experience</h4>
 </span>
 </div>
 </section><section>
-<h1 id="execution-model">Execution Model</h1>
-<h2 class="accent" id="revised">Revised</h2>
+<h1 id="revised-execution-model">Revised execution model</h1>
 
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/structure-revised-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/structure-revised-1.png" alt="" style="height: 378px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/structure-revised-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/structure-revised-2.png" alt="" style="height: 378px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/structure-revised-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/structure-revised-3.png" alt="" style="height: 378px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='3'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/structure-revised-4.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/structure-revised-4.png" alt="" style="height: 378px; ">
+</figure>
 </span>
 
 </div>
 </section><section>
-<h1 id="learning-settings">Learning Settings</h1>
+<h1 id="learning-setup">Learning setup</h1>
 <div class="container">
 <span class='fragment col' data-fragment-index='0'>
-  <p><span class='accent'><strong>Multi Agent Systems</strong></span></p>
+  <p><span class='accent'><strong>Multiple agents</strong></span></p>
 </span>
 <span class='fragment col' data-fragment-index='1'>
-  <p><span class='accent'><strong>Homogenous Behaviour</strong></span></p>
+  <p><span class='accent'><strong>Homogeneous behaviour</strong></span></p>
 </span>
 <span class='fragment col' data-fragment-index='2'>
-  <p><span class='accent'><strong>Centralised Traning Decentralised Execution</strong></span></p>
+  <p><span class='accent'><strong>Centralised training, decentralised execution</strong></span></p>
 </span>
 </div>
 
 <div class="col r-stack">
 <span class='fragment fade-in' data-fragment-index='0'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-1.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-1.png" alt="" style="height: 342px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='1'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-2.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-2.png" alt="" style="height: 342px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='2'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-3.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-3.png" alt="" style="height: 342px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='3'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-4.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-4.png" alt="" style="height: 342px; ">
+</figure>
 </span>
 <span class='fragment fade-in' data-fragment-index='4'>
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-5.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/algorithm-learning-5.png" alt="" style="height: 342px; ">
+</figure>
 </span>
 
 </div>
 </section><section>
-<h1 id="case-study">Case Study</h1>
-<h2 class="accent" id="improve-gradient-cast">Improve Gradient Cast</h2>
+<h1 id="case-study">Case study</h1>
+<h2 class="accent" id="improving-gradient-cast">Improving gradient cast</h2>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Gradient Cast Main block for collective behavior
+
+<ul>
+<li class="fragment">
+Gradient cast is a building block for collective behaviour
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Broadcast information
+<ul>
+<li class="fragment">
+Information dissemination
 </li>
-<li class='fragment '  style="color: #888;">
+<li class="fragment">
 Team formation
 </li>
-<li class='fragment '  style="color: #888;">
-High-Level pattern
+<li class="fragment">
+Higher-level coordination patterns
 </li>
- </ul> 
-<li class='fragment '  style="color: #888;">
-The behaviour could depend of the environment dynamics
+</ul>
+<li class="fragment">
+Behaviour depends on environmental dynamics
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Several Issues: non-smooth output, slow-rising problem, problem with highly-dynamic nodes
+<ul>
+<li class="fragment">
+Challenges include abrupt output changes, slow rising and high node mobility
 </li>
-<li class='fragment '  style="color: #888;">
-Typical approach: <span class='highlight'>ad-hoc heuristic</span>
+<li class="fragment">
+A common approach is to use task-specific heuristics
 </li>
- </ul> 
+</ul>
 
- </ul> 
+</ul>
+
 
 </section><section>
-<h1 id="preliminary-result">Preliminary Result</h1>
-<h2 class="accent" id="handle-slow-rising-problem">Handle slow rising problem</h2>
+<h1 id="preliminary-result">Preliminary result</h1>
+<h2 class="accent" id="addressing-the-slow-rising-problem">Addressing the slow-rising problem</h2>
 <p>
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>State</strong></span>: a window of neighbours output
+
+<ul>
+<li class="fragment">
+<span class='accent'><strong>State</strong></span>: a window of neighbours’ outputs
 </li>
-<li class='fragment '  style="color: #888;">
+<li class="fragment">
 <span class='accent'><strong>Actions</strong></span>: decrease or increase output
 </li>
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>Reward</strong></span>: 0 if the output is the same of an oracle, -1 otherwise
+<li class="fragment">
+<span class='accent'><strong>Reward</strong></span>: 0 when the output matches the oracle, −1 otherwise
 </li>
 
- </ul> 
+</ul>
+
 
 
 
 <span class='fragment ' >
-  <figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/output-many-nodes.png" style="height:360px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <figure>
+  <img src="https://cric96.github.io/hello-aarhus/output-many-nodes.png" alt="" style="height: 360px; ">
+</figure>
 
 </span>
 </p>
+</section><section>
+<h1 id="efficient-collective-computation">Efficient collective computation</h1>
+<h3 class="accent" id="distributed-scheduling-with-q-learning">Distributed scheduling with Q-learning</h3>
+<p class="reference">G. Aguzzi et al., <cite>Addressing Collective Computations Efficiency: Towards a Platform-level Reinforcement Learning Approach</cite></p>
+</section><section>
+<h1 id="adaptive-local-scheduling">Adaptive local scheduling</h1>
 
 
- <ul class=> 
 
- </ul> 
+<ul>
+<li class="fragment fade-in" data-fragment-index="0">
+Devices can execute rounds asynchronously.
+</li>
+<li class="fragment fade-in" data-fragment-index="1">
+A periodic scheduler triggers rounds at fixed intervals.
+</li>
+<li class="fragment fade-in" data-fragment-index="2">
+<a href="https://lmcs.episciences.org/8755">Time-fluid coordination</a> makes round scheduling programmable.
+</li>
+<li class="fragment fade-in" data-fragment-index="3">
+A reinforcement learning agent adjusts each device’s schedule.
+</li>
+
+</ul>
+
 
 </section><section>
-<h1 class="r-fit-text" id="addressing-collective-computation-efficency">Addressing Collective Computation Efficency</h1>
-<h3 class="accent" id="distributed-schedulers-through-q-learning">Distributed Schedulers through Q-Learning</h3>
-<p><strong>Reference:</strong> G. Aguzzi et al, <span class='accent'>Addressing Collective Computations Efficiency through Reinforcement Learning</span></p>
-</section><section>
-<h1 id="high-level-idea-1">High-Level Idea</h1>
-<h3 class="accent" id="adjust-local-scheduling-following-environment-condition">Adjust local scheduling following environment condition</h3>
+<h1 id="scheduling-objectives">Scheduling objectives</h1>
 
 
- <ul class=> 
-<li class='fragment fade-in' data-fragment-index='0' style="color: #888;">
-The Aggregate Computing model <span class='accent'>does not</span> enforce a global-synchronization
-</li>
-<li class='fragment fade-in' data-fragment-index='1' style="color: #888;">
-Current Implementation <span class='highlight'><i class="fa-solid  fa-solid  fa-arrow-right "> </i></span> Periodic possibly async execution
-</li>
-<li class='fragment fade-in' data-fragment-index='2' style="color: #888;">
-Frontier: <span class='accent'>Time-Fluid Field-Based Coordination through Programmable Distributed Schedulers</span>
-</li>
-<li class='fragment fade-in' data-fragment-index='3' style="color: #888;">
-<strong><span class='accent'>Reinforcement Learning</span></strong> agent tunes the local node schedulers
-</li>
 
- </ul> 
-
-</section><section>
-<h1 id="integration-perspective">Integration perspective</h1>
-<h3 class="accent" id="learning-goals">Learning goals</h3>
-
-
- <ul class=> 
-<li class='fragment fade-in'  style="color: #888;">
-Reducing the collective power consumption <span class='fragment ' ><i class="fa-solid  fa-solid  fa-arrow-right "> </i> <strong><span class='accent'>green</span> <span class='accent'>computing</span></strong></span>
+<ul>
+<li class="fragment fade-in">
+Reduce power consumption across the network.
 </li>
-<li class='fragment fade-in'  style="color: #888;">
-Improve collective computation convergence time
+<li class="fragment fade-in">
+Shorten convergence time.
 </li>
-<li class='fragment fade-in'  style="color: #888;">
-Multi-Objective problems
+<li class="fragment fade-in">
+Balance the two objectives.
 </li>
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Configurable balance between performance w.r.t. consumption
+<ul>
+<li class="fragment">
+Tune the trade-off between convergence speed and power consumption.
 </li>
- </ul> 
+</ul>
 
- </ul> 
+</ul>
+
 
 </section><section>
-<h1 id="case-study-1">Case Study</h1>
-<h3 class="accent" id="reduce-the-power-consumption-of-self-stabilizing-building-blocks">Reduce the Power consumption of self-stabilizing Building blocks</h3>
+<h1 id="case-study-1">Case study</h1>
+<h3 class="accent" id="power-consumption-of-self-stabilising-building-blocks">Power consumption of self-stabilising building blocks</h3>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>State</strong></span>: local output derivate
+
+<ul>
+<li class="fragment">
+<span class='accent'><strong>State</strong></span>: rate of change of the local output
 </li>
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>Actions</strong></span>: next wake-up time
+<li class="fragment">
+<span class='accent'><strong>Actions</strong></span>: time until the next round
 </li>
-<li class='fragment '  style="color: #888;">
-<span class='accent'><strong>Reward</strong></span>: near 0 if the output is stable, -1 in the other cases
+<li class="fragment">
+<span class='accent'><strong>Reward</strong></span>: near 0 when the output is stable, −1 otherwise
 </li>
 
- </ul> 
+</ul>
+
 
 
 
 <span class='fragment col' >
-  <h4 class="highlight" id="result-overview">Result overview</h4>
-<figure class="">
-    <img src="https://cric96.github.io/hello-aarhus/image-rl-500-plain.png" style="height:270px; ; max-width: 95vw;max-height: 80vh;object-fit: contain;" >
-    <figcaption>  </figcaption>
-  </figure>
+  <h4 class="highlight" id="results">Results</h4>
+<figure>
+  <img src="https://cric96.github.io/hello-aarhus/image-rl-500-plain.png" alt="" style="height: 270px; ">
+</figure>
 
 </span>
 
 </section><section>
-<h1 id="what-we-learn-so-far">What we learn so far</h1>
-<h2 class="accent" id="challenges">Challenges</h2>
+<h1 id="open-challenges">Open challenges</h1>
 
 
- <ul class=> 
-<li class='fragment '  style="color: #888;">
-Multi-agent credit assignment problem
+
+<ul>
+<li class="fragment">
+Assigning credit to individual agents
 </li>
-<li class='fragment '  style="color: #888;">
-Multi-objective goals
+<li class="fragment">
+Balancing competing objectives
 </li>
-<li class='fragment '  style="color: #888;">
-Hand-crafted state encoding are inadequate (variable neighborhood)
+<li class="fragment">
+Encoding state when neighbourhoods change
 </li>
-<li class='fragment '  style="color: #888;">
-Environment partial observability
+<li class="fragment">
+Learning with partial observations
 </li>
 
- </ul> 
+</ul>
+
 
 </section>
 </section>
 <section data-noprocess data-shortcode-slide
-        data-background-color="black"
+        data-background-color="#132638"
         data-background-iframe="https://cric96.github.io/hello-aarhus/waves-thanks.html"
-        data-preload="true"
-        data-transition="zoom">
-<h1 class="white-text" id="thank-you">Thank you!</h1>
+        data-background-opacity="0.72">
+<h1 class="white-text" id="thank-you">Thank you</h1>
 </section>
 
 </div>
@@ -1227,7 +1107,7 @@ Environment partial observability
 
 <a href="https://cric96.github.io/hello-aarhus/reveal-js/dist/print/" id="print-location" style="display: none;"></a>
 
-<script type="application/json" id="reveal-hugo-site-params">{"custom_theme":"custom-theme.scss","custom_theme_compile":true,"custom_theme_options":{"enablesourcemap":true,"targetpath":"css/custom-theme.css"},"height":900,"highlight_theme":"solarized-dark","history":true,"mermaid":[{"startOnLoad":false,"theme":"default"}],"slide_number":false,"theme":"serif","transition":"slide","transition_speed":"fast","width":1440}</script>
+<script type="application/json" id="reveal-hugo-site-params">{"custom_theme":"custom-theme.scss","custom_theme_compile":true,"custom_theme_options":{"enablesourcemap":true,"targetpath":"css/custom-theme.css"},"height":900,"highlight_theme":"solarized-dark","history":true,"slide_number":false,"theme":"white","transition":"fade","transition_speed":"fast","width":1440}</script>
 <script type="application/json" id="reveal-hugo-page-params">null</script>
 
 <script src="https://cric96.github.io/hello-aarhus/reveal-js/dist/reveal.js"></script>
@@ -1267,7 +1147,7 @@ Environment partial observability
   
   var revealHugoDefaults = { center: true, controls: true, history: true, progress: true, transition: "slide" };
 
-  var revealHugoPlugins = { 
+  var revealHugoPlugins = {
     plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealZoom ]
    };
   var revealHugoSiteParams = JSON.parse(document.getElementById('reveal-hugo-site-params').innerHTML);
@@ -1282,56 +1162,23 @@ Environment partial observability
 </script>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  <script src="https://cdn.jsdelivr.net/npm/mermaid@9.1.6/dist/mermaid.min.js"></script>
-  <script>
-    mermaid.initialize({"startOnLoad":false,"theme":"default"});
-
-    let render = (event) => {
-      let mermaidElems = event.currentSlide.querySelectorAll('.mermaid');
-      if (!mermaidElems.length){
-          return
-      }
-      mermaidElems.forEach(mermaidElem => {
-          let processed = mermaidElem.getAttribute('data-processed');
-          if (!processed){
-              
-              mermaid.init(undefined, mermaidElem);
-          }
-      });
-    };
-    Reveal.addEventListener('slidechanged', render);
-    Reveal.addEventListener('ready', render);
-  </script>
-
     <script>
-    MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']]
-      },
-      svg: {
-        fontCache: 'global'
-      }
-    };
-</script>
+  for (const video of document.querySelectorAll('.talk-video')) {
+    const link = video.querySelector('a');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || video.querySelector('iframe')) return;
 
-<script type="text/javascript" id="MathJax-script" async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+      event.preventDefault();
+      const player = document.createElement('iframe');
+      player.src = 'https://www.youtube.com/embed/' + video.dataset.youtubeId + '?autoplay=1&enablejsapi=1';
+      player.title = link.dataset.videoTitle;
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      video.prepend(player);
+      link.textContent = 'Open on YouTube';
+      link.setAttribute('aria-label', 'Open ' + link.dataset.videoTitle + ' on YouTube');
+    });
+  }
 </script>
 
     
