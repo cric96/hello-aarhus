@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Network animation</title>
   <style>
     body { margin: 0; background: #fdf6e3; }
-    #background { height: 100vh; }
+    #background { position: fixed; inset: 0; overflow: hidden; }
   </style>
 </head>
 <body>
@@ -14,8 +15,9 @@
   <script src="vendor/vanta/vanta.net.min.js"></script>
   <script>
     if (window.VANTA && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      VANTA.NET({
-        el: "#background",
+      const background = document.getElementById("background");
+      const animation = VANTA.NET({
+        el: background,
         color: 0xb58900,
         backgroundColor:0xfdf6e3,
         mouseControls: false,
@@ -28,6 +30,7 @@
         points: 6.00,
         spacing: 20.00
       });
+      new ResizeObserver(() => animation.resize()).observe(background);
     }
   </script>
 </body>
