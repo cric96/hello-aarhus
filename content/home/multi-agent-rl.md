@@ -3,140 +3,112 @@ weight = 4
 +++
 
 {{% vertical start %}}
-{{% slide background-image=background-marl.jpg background-opacity=0.3 preload=true %}}
+{{% slide background-image="background-marl.jpg" background-opacity="0.22" background-color="#132638" %}}
 
-# Multi-Agent Reinforcement Learning {.r-fit-text }
-## Overview {.accent}
-
+# Multi-agent reinforcement learning
 
 ---
 
-## Reinforcement Learning
+# Reinforcement learning
+
 {{% col class="r-stack" %}}
-
-{{% fragment  index="0" %}}
-{{< image height=35 src="/rl-1.png" >}} 
+{{< image height=29 src="/rl-1.png" >}}
+{{% fragment index="0" %}}
+{{< image height=29 src="/rl-2.png" >}}
 {{% /fragment %}}
-
 {{% fragment index="1" %}}
-{{< image height=35 src="/rl-2.png" >}} 
+{{< image height=29 src="/rl-3.png" >}}
 {{% /fragment %}}
-
-{{% fragment index="2" %}}
-{{< image height=35 src="/rl-3.png" >}} 
-{{% /fragment %}}
-
 {{% /col %}}
-{{% fragment index="3" %}}
-**Simple**, but **flexible** and {{% accent c="**extremely powerful**" %}}
-{{% /fragment %}}
+
 {{% row %}}
-{{% fragment index="4" class="col" %}}
-#### DQN in Atari
-{{% youtube TmPfTpjtdgg %}}
+{{% fragment index="2" class="col" %}}
+#### DQN on Atari
+{{< talk-video "TmPfTpjtdgg" "DQN on Atari" >}}
 {{% /fragment %}}
 
-{{% fragment index="5" class="col" %}}
-
-#### Alpha Zero
-{{% youtube 7L2sUGcOgh0 %}}
-
+{{% fragment index="2" class="col" %}}
+#### AlphaZero
+{{< talk-video "7L2sUGcOgh0" "AlphaZero" >}}
 {{% /fragment %}}
 
-{{% fragment index="6" class="col" %}}
-
-#### Hike And Seek
-{{% youtube kopoLzvh5jY %}}
-
+{{% fragment index="2" class="col" %}}
+#### Hide-and-seek
+{{< talk-video "kopoLzvh5jY" "Hide-and-seek" >}}
 {{% /fragment %}}
 {{% /row %}}
 
 ---
 
-# From Single-Agent To Multi-Agent
+# Single-agent and multi-agent learning
 
-{{% accent c="Multiple agents learn together the best policy that maximises a long-term reward signal." %}}
+Multiple agents learn policies to maximise long-term rewards while interacting in a shared environment.
 
 {{% row %}}
-{{% fragment class="fade-in" index="0" class="col" %}}
-{{< image height=30 src="/single-agent.png" >}} 
-{{% /fragment %}}
-{{% fragment class="fade-in" index="1" class="col" %}}
+{{% col %}}
+#### Single agent
+{{< image height=30 src="/single-agent.png" >}}
+{{% /col %}}
+{{% fragment class="col" %}}
+#### Multiple agents
 {{< image height=30 src="/multi-agent.png" >}}
 {{% /fragment %}}
 {{% /row %}}
 
-
 ---
 
-# Multi-Agent Tasks
+# Multi-agent tasks
 
 {{% row %}}
-{{% fragment class="col" index="0" %}}
-{{% col class="r-stack" %}}
-{{% fragment index="0" %}}
-### Cooperative {.highlight}
+{{% fragment class="col" %}}
+### Cooperative
+{{< image height=30 src="/cooperative.jpg" >}}
 {{% /fragment %}}
-{{% fragment index="3" %}}
-### Cooperative {.accent}
+{{% fragment class="col" %}}
+### Competitive
+{{< image height=30 src="/competitive.jpg" >}}
 {{% /fragment %}}
-{{% /col %}}
-{{< image height=30 src="/cooperative.jpg" >}} 
-{{% /fragment %}}
-{{% fragment class="col" index="1" %}}
-{{%col%}}### Competitive {.highlight}{{%/col%}}
-{{< image height=30 src="/competitive.jpg" >}} 
-{{% /fragment %}}
-{{% fragment class="col" index="2" %}}
-{{%col%}}### Mixed {.highlight}{{%/col%}}
-{{< image height=30 src="/mixed.jpg" >}} 
+{{% fragment class="col" %}}
+### Mixed
+{{< image height=30 src="/mixed.jpg" >}}
 {{% /fragment %}}
 {{% /row %}}
 
 ---
 
-# Cooperative Task
+# Cooperative tasks
 
 {{% row %}}
-{{% fragment class="col" index="0" %}}
-{{% col class="r-stack" %}}
-{{% frag index="0" c="### Homogenous" %}}
-{{% frag c="### Homogenous {.accent}" index="6" %}}
+{{% col %}}
+### Homogeneous agents
+
+- Agents have the same capabilities and can share a policy.
+- Policy sharing is common in swarm-like systems.
 {{% /col %}}
-{{% frag-list kind="ul" %}}
-{{% frag-li "fade-in" 2 %}} each agent has the {{% accent c="same" %}} **capabilities** {{% /frag-li %}}
-{{% frag-li "fade-in" 3 %}} **{{% accent c="goal" %}}**: find the same policy that maximise the collective good {{% /frag-li %}}
-{{% frag-li "fade-in" 6 %}} typical choice for swarm-like systems {{% /frag-li %}}
+{{% fragment class="col" %}}
+### Heterogeneous agents
 
-{{%/ frag-list %}}
+- Agents can have different capabilities and policies.
+- Their policies serve a shared objective.
 {{% /fragment %}}
-
-{{% fragment class="col" index="1" %}}
-### Heterogeneous
-
-{{% frag-li "fade-in" 4 %}} each agent could have {{% accent c="different" %}} **capabilities** {{% /frag-li %}}
-{{% frag-li "fade-in" 5 %}}  **{{% accent c="goal" %}}**: maximise each policy to maximise the collective good {{% /frag-li %}}
-
-{{% /fragment %}}
-
 {{% /row %}}
 
 ---
 
-# Learning Settings
+# Training and execution
 
 {{% row %}}
-{{% fragment class="col" index="0" %}}
-#### Centralised Training Centralised Execution {.highlight}
-{{< image height=30 src="/learning-scheme-clce.jpg" >}} 
+{{% fragment class="col" %}}
+#### Centralised training and execution
+{{< image height=30 src="/learning-scheme-clce.jpg" >}}
 {{% /fragment %}}
-{{% fragment index="1" class="col" %}}
-#### Decentralised Training Decentralised Execution {.highlight }
-{{< image height=30 src="/learning-scheme-dtde.jpg" >}} 
+{{% fragment class="col" %}}
+#### Decentralised training and execution
+{{< image height=30 src="/learning-scheme-dtde.jpg" >}}
 {{% /fragment %}}
-{{% fragment class="col" index="2" %}}
-#### Centralised Training Decentralised Execution  {.highlight}
-{{< image height=30 src="/learning-scheme-ctde.jpg" >}} 
+{{% fragment class="col" %}}
+#### Centralised training, decentralised execution
+{{< image height=30 src="/learning-scheme-ctde.jpg" >}}
 {{% /fragment %}}
 {{% /row %}}
 

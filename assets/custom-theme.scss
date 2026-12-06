@@ -1,128 +1,191 @@
 @import "reveal-js/dist/theme/template/mixins";
 @import "reveal-js/dist/theme/template/settings";
 
+$backgroundColor: #f7f8fa;
+$mainColor: #243648;
+$headingColor: #132638;
+$linkColor: #006963;
+$linkColorHover: #004e4a;
+$selectionBackgroundColor: #006963;
 
-// Include theme-specific fonts
-@import url('https://fonts.googleapis.com/css?family=Signika Negative');
-
-
-$mainFontSize: 2em;
-$mainFont: 'Signika Negative', sans-serif;
-$headingFont: 'Signika Negative', sans-serif;
-$headingLetterSpacing: normal;
-$headingFontWeight: 600;
-
-$heading1Size: 2.5em;
-$heading2Size: 1.6em;
-$heading3Size: 1.3em;
-$heading4Size: 1.0em;
-$heading5Size: 0.8em;
-$heading6Size: 0.6em;
-
-// Solarized color theme
-/**
- * Solarized colors by Ethan Schoonover
- */
-
-// Solarized colors
-$base03:    #002b36;
-$base02:    #073642;
-$base01:    #586e75;
-$base00:    #657b83;
-$base0:     #839496;
-$base1:     #93a1a1;
-$base2:     #eee8d5;
-$base3:     #fdf6e3;
-$yellow:    #b58900;
-$orange:    #cb4b16;
-$red:       #dc322f;
-$magenta:   #d33682;
-$violet:    #6c71c4;
-$blue:      #268bd2;
-$cyan:      #2aa198;
-$green:     #859900;
-
-// Override theme settings (see ../template/settings.scss)
-$mainColor: $base00;
-$headingColor: $base01;
-$headingTextShadow: none;
-$backgroundColor: $base3;
-$linkColor: $blue;
-$linkColorHover: lighten( $linkColor, 20% );
-$selectionBackgroundColor: $magenta;
+$mainFont: "Inter", "Segoe UI", system-ui, sans-serif;
+$headingFont: $mainFont;
+$codeFont: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+$mainFontSize: 34px;
+$blockMargin: 22px;
+$headingFontWeight: 700;
+$headingTextTransform: none;
+$headingLetterSpacing: -0.035em;
+$headingLineHeight: 1.1;
+$heading1Size: 1.9em;
+$heading2Size: 1.4em;
+$heading3Size: 1.08em;
+$heading4Size: 0.96em;
 
 @import "reveal-js/dist/theme/template/theme";
 
+.reveal .slides section {
+  box-sizing: border-box;
+  padding-inline: 56px;
+  line-height: 1.36;
+}
+
+.reveal .slides section.stack {
+  padding: 0;
+}
+
+.reveal h1 {
+  margin-bottom: 36px;
+  text-wrap: balance;
+}
+
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+  text-wrap: balance;
+}
+
+.reveal h1 + h2,
+.reveal h1 + h3 {
+  margin-top: -14px;
+}
+
+.reveal ul,
+.reveal ol {
+  margin: 0.35em 0 0.35em 1.1em;
+}
+
+.reveal li + li {
+  margin-top: 0.3em;
+}
+
+.reveal li h4 {
+  margin-bottom: 0.2em;
+}
+
 .reveal pre {
-	margin: 1em auto;
+  width: 100%;
+  margin: 0.6em 0;
+  box-shadow: none;
 }
 
-.reveal strong,
-.reveal b {
-	font-weight: bold;
+.reveal pre code {
+  max-height: 240px;
+  line-height: 1.45;
 }
 
-.reveal em {
-	font-style: italic;
+.reveal figure {
+  margin: 0.45em 0;
 }
 
-.reveal section img {
-	border: 0em;
-	box-shadow: none;
+.reveal figure img {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
 }
 
-
-
-.reveal ul {
-	margin: .2em .2em .2em;
+.reveal figcaption,
+.reveal .reference {
+  margin-top: 0.5em;
+  font-size: 0.78em;
+  color: #43576a;
 }
 
-.gist-it-gist .gist-file .gist-data pre, .gister-gist .gist-file .gist-data pre {
-	box-shadow: none !important;
-}
-
-// Used for multiple in row images
-.container {
-	display: flex;
-  justify-content: center;
+.reveal .container {
+  display: flex;
   align-items: flex-start;
+  justify-content: center;
+  gap: 34px;
+  margin: 0.65em 0;
 }
 
-.col {
-	flex: 1;
-	margin: 0.1em;
+.reveal .container > * {
+  flex: 1 1 0;
+  min-width: 0;
 }
 
-//
-.white-text {
-	color: white !important;
+.reveal .container > .col > :first-child {
+  margin-top: 0;
 }
 
-.highlight {
-	color: $cyan !important;
+.reveal .container iframe {
+  max-width: none;
 }
 
-.accent {
-	color: $magenta !important;
+.reveal .no-bullet {
+  list-style: none;
+  margin-left: 0;
 }
 
-.reveal .progress {
-	color: $magenta;
+.reveal .accent,
+.reveal .highlight {
+  color: $linkColor;
 }
 
-.bad {
-	color: $red !important;
+.reveal .slides section[data-background-color="#132638"] {
+  color: #e6edf2;
 }
 
-.ok {
-	color: $green !important;
+.reveal .slides section[data-background-color="#132638"] :is(h1, h2, h3, h4) {
+  color: #fff;
 }
 
-.no-bullet {
-	list-style-type: none !important;
+.reveal .slides section[data-background-color="#132638"] a {
+  color: #8de1d6;
 }
 
-.inverse {
-	color: $base2 !important;
+.reveal .slides section.cover h1 {
+  max-width: 1000px;
+  margin-inline: auto;
+  font-size: 2.45em;
 }
 
+.reveal .cover p {
+  margin-block: 0.35em;
+}
+
+.reveal .cover .contact {
+  margin-top: 0.9em;
+  font-size: 0.78em;
+}
+
+.reveal .slides section .r-stack > :has(~ .fragment.visible) {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.reveal.fade .slides section:is(.past, .future) {
+  transition: none !important;
+}
+
+.reveal .slides section .fragment {
+  transition-duration: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal .slides section,
+  .reveal .slide-background,
+  .reveal .slides section .fragment {
+    transition: none !important;
+  }
+}
+
+.reveal .talk-video {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  min-height: 4em;
+  margin: 0.4em 0;
+  padding: 0.35em;
+  background: #e9eef2;
+  font-size: 0.85em;
+}
+
+.reveal .talk-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  margin: 0 0 0.35em;
+}

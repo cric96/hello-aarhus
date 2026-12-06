@@ -1,14 +1,18 @@
 <script>
-    MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']]
-      },
-      svg: {
-        fontCache: 'global'
-      }
-    };
-</script>
+  for (const video of document.querySelectorAll('.talk-video')) {
+    const link = video.querySelector('a');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || video.querySelector('iframe')) return;
 
-<script type="text/javascript" id="MathJax-script" async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+      event.preventDefault();
+      const player = document.createElement('iframe');
+      player.src = 'https://www.youtube.com/embed/' + video.dataset.youtubeId + '?autoplay=1&enablejsapi=1';
+      player.title = link.dataset.videoTitle;
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      video.prepend(player);
+      link.textContent = 'Open on YouTube';
+      link.setAttribute('aria-label', 'Open ' + link.dataset.videoTitle + ' on YouTube');
+    });
+  }
 </script>

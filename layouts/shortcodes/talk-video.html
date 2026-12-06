@@ -1,0 +1,5 @@
+{{- $id := .Get 0 -}}
+{{- $title := .Get 1 -}}
+<div class="talk-video" data-youtube-id="{{ $id }}">
+  <a href="https://www.youtube.com/watch?v={{ $id }}" target="_blank" rel="noopener" aria-label="Play {{ $title }}" data-video-title="{{ $title }}">Play video</a>
+</div>

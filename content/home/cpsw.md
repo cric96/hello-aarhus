@@ -3,40 +3,40 @@ weight = 1
 +++
 {{% vertical start %}}
 
-{{% slide preload=true background-iframe="boids.html" transition="zoom" %}}
+{{% slide background-iframe="boids.html" %}}
 
-# Cyber-Physical Swarm
-<h3 class="accent"> <span class="fragment"> Swarm Behaviours </span> <span class="fragment"> {{< fa plus >}} </span> <span class="fragment"> Cyber-Physical Interaction </span> </h3>
+# Cyber-physical swarms
+### Swarm behaviour and cyber-physical interaction {.accent}
 
 ---
 
-# Context
+# What makes a cyber-physical swarm?
 
 {{% row %}}
-{{% fragment class="col" %}} 
-#### Many Networked Agents
-{{< image height="30" src="/network.png" >}} 
+{{% fragment class="col" %}}
+#### Networked agents
+{{< image height="30" src="/network.png" >}}
 {{% /fragment %}}
-{{% fragment class="col" %}} 
-#### Cyber-Physical Systems
-{{< image height="30" src="/cps.png" >}} 
+{{% fragment class="col" %}}
+#### Cyber-physical systems
+{{< image height="30" src="/cps.png" >}}
 {{% /fragment %}}
-{{% fragment class="col" %}} 
-#### Collective Behaviour  
-{{< image height="30" src="/ci.png" >}} 
+{{% fragment class="col" %}}
+#### Collective behaviour
+{{< image height="30" src="/ci.png" >}}
 {{% /fragment %}}
 
 {{% /row %}}
 
 ---
 
-# Why we do care about it?
+# Why study cyber-physical swarms?
 
 {{% frag-list kind=ul %}}
 
-{{% frag-li %}} Pervasive/Ubiquitous Computing {{% /frag-li %}}
-{{% frag-li %}} **{{% accent c="Systems of today!" %}}** {{% /frag-li %}}
-{{% frag-li %}} Traditional "Approaches" *{{% highlight c="need significant improvement" %}}* {{% /frag-li %}}
+{{% frag-li %}} Pervasive and ubiquitous computing {{% /frag-li %}}
+{{% frag-li %}} Already relevant to today’s systems {{% /frag-li %}}
+{{% frag-li %}} Conventional engineering approaches need to account for collective behaviour {{% /frag-li %}}
 {{% /frag-list %}}
 
 ---
@@ -46,91 +46,90 @@ weight = 1
 
 {{% row %}}
 {{% fragment class="col" %}}
-### Swarm Robotics
-{{< image height="30" src="/swarm.jpg">}} 
+### Swarm robotics
+{{< image height="30" src="/swarm.jpg">}}
 {{% /fragment %}}
 {{% fragment class="col" %}}
-### Crowd Engineering
-{{< image height="30" src="/crowd.png">}} 
+### Crowd engineering
+{{< image height="30" src="/crowd.png">}}
 {{% /fragment %}}
 {{% fragment class="col" %}}
-### Smart Cities
-{{< image height="30" src="/smart-city.jpg">}} 
+### Smart cities
+{{< image height="30" src="/smart-city.jpg">}}
 {{% /fragment %}}
 {{% /row %}}
 
 ---
 
-# How??
+# Engineering goals and challenges
 {{% frag-list kind=ul %}}
 {{% frag-li %}} ### Goals {.highlight}
 {{% /frag-li %}}
   {{% frag-list kind=ul %}}
-  {{% frag-li %}} Robust Collective Behavior {{% /frag-li %}}
-  {{% frag-li %}} Self-* Behaviours {{% /frag-li %}}
-  {{% frag-li %}} Decoupling from **{{%accent c=Functional %}}** and **{{% accent c=Non-Functional %}}** aspects {{% /frag-li %}}
+  {{% frag-li %}} Robust collective behaviour {{% /frag-li %}}
+  {{% frag-li %}} Self-organising behaviour {{% /frag-li %}}
+  {{% frag-li %}} Separate functional and non-functional concerns {{% /frag-li %}}
   {{% /frag-list %}}
 {{% frag-li %}} ### Challenges {.highlight} {{% /frag-li %}}
   {{% frag-list kind=ul %}}
 
-  {{% frag-li %}} Distributed Control {{% /frag-li %}}
+  {{% frag-li %}} Distributed control {{% /frag-li %}}
   {{% frag-li %}} Failures {{% /frag-li %}}
-  {{% frag-li %}} Global-to-local mapping {{% /frag-li %}}
-  {{% frag-li %}} Uncertanties {{% /frag-li %}}
+  {{% frag-li %}} Translate global goals into local rules {{% /frag-li %}}
+  {{% frag-li %}} Uncertainty {{% /frag-li %}}
   {{% /frag-list %}}
 {{% /frag-list %}}
 
 ---
 
 
-# Inspiration {{< fa fa arrow-right 2 >}} {{%fragment%}} {{< highlight c="Nature" >}} {{%/fragment%}}
+# Inspiration from nature
 
 {{% row %}}
 
-{{% fragment class="col" %}} 
-{{< youtube IpKL-URul2I >}}
+{{% fragment class="col" %}}
+{{< talk-video "IpKL-URul2I" "Ants" >}}
 ###  {{< highlight c="Ants" >}}
 {{% /fragment %}}
 
-{{% fragment class="col" %}}  
-{{< youtube UNroEwFxh6I >}}
+{{% fragment class="col" %}}
+{{< talk-video "UNroEwFxh6I" "Bees" >}}
 ### {{< highlight c="Bees" >}}
 {{% /fragment %}}
 
-{{% fragment class="col" %}}  
-{{< youtube B6M_XgiONoo >}}
-### {{< highlight c="Fish School" >}}
+{{% fragment class="col" %}}
+{{< talk-video "B6M_XgiONoo" "Schooling fish" >}}
+### {{< highlight c="Schooling fish" >}}
 {{% /fragment %}}
 
 {{% /row %}}
 
 ---
 
-# Engineering "Artificial" Swarms
+# Engineering artificial swarms
 {{% frag-list kind=ul %}}
-{{% frag-li %}} ### Model {.highlight} {{% /frag-li %}} 
+{{% frag-li %}} ### Model {.highlight} {{% /frag-li %}}
 {{% frag-list kind=ul %}}
-{{% frag-li %}} **How can we describe the dynamics of a systems?** {{% /frag-li %}} 
+{{% frag-li %}} **How do we model system dynamics?** {{% /frag-li %}}
 {{% frag-list kind=ul %}}
-{{% frag-li %}} Homogenenous Behaviour {{% /frag-li %}} 
-{{% frag-li %}} {{% accent c=Neighborhood %}} or {{% accent c=Environment %}} based interactions {{% /frag-li %}} 
-{{% frag-li %}} Proactive execution model {{% /frag-li %}} 
+{{% frag-li %}} Homogeneous behaviour {{% /frag-li %}}
+{{% frag-li %}} Interactions with neighbours or through the environment {{% /frag-li %}}
+{{% frag-li %}} Proactive execution {{% /frag-li %}}
 {{% /frag-list %}}
 {{% /frag-list %}}
-{{% frag-li %}} ### Language Specification {.highlight} {{% /frag-li %}}
+{{% frag-li %}} ### Programming abstractions {.highlight} {{% /frag-li %}}
 {{% frag-list kind=ul %}}
-{{% frag-li %}} **How can we specify a collective behaviour?** {{% /frag-li %}} 
+{{% frag-li %}} **How do we specify collective behaviour?** {{% /frag-li %}}
 {{% frag-list kind=ul %}}
-{{% frag-li %}} **{{% accent c="Predicatable Emergent" %}}** Behaviours {{% /frag-li %}} 
-{{% frag-li %}} Good abstractions {{% /frag-li %}} 
+{{% frag-li %}} Predictable emergent behaviour {{% /frag-li %}}
+{{% frag-li %}} Composable abstractions {{% /frag-li %}}
 {{% /frag-list %}}
 
 {{% /frag-list%}}
 {{% frag-li %}} ### Simulation {.highlight} {{% /frag-li %}}
 {{% frag-list kind=ul %}}
-{{% frag-li %}} **How can we verify our collective programs?** {{% /frag-li %}} 
+{{% frag-li %}} **How do we verify collective programs?** {{% /frag-li %}}
 {{% /frag-list %}}
 {{% /frag-list %}}
 
 {{% vertical end %}}
-

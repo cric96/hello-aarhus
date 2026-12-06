@@ -1,5 +1,5 @@
 languageCode = "en-us"
-title = "Todo: A title"
+title = "Engineering cyber-physical swarms"
 disableKinds = ["sitemap", "RSS"]
 theme = "reveal-hugo"
 publishDir = "build"
@@ -9,7 +9,7 @@ canonifyURLs = true
 # relativeURLs = true
 # uglyURLs = true
 
-[author]
+[params.author]
 name = "Gianluca Aguzzi"
 
 # currently only the unsafe mode for goldmark is supported
@@ -29,10 +29,10 @@ isHTML = true
 
 [params.reveal_hugo]
 history = true
-theme = "serif"
+theme = "white"
 highlight_theme = "solarized-dark"
 slide_number = false
-transition = "slide"
+transition = "fade"
 transition_speed = "fast"
 custom_theme = "custom-theme.scss"
 custom_theme_compile = true
@@ -42,7 +42,3 @@ height = 900
 [params.reveal_hugo.custom_theme_options]
 targetPath = "css/custom-theme.css"
 enableSourceMap = true
-
-[[params.reveal_hugo.mermaid]]
-startOnLoad = false
-theme = "default"

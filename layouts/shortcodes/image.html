@@ -1,17 +1,13 @@
-{{ $heightContent := "" }}
-{{ $widthContent := "" }}
-
-{{ $heightPage := float .Site.Params.reveal_hugo.height }}
-{{ $widthPage := float .Site.Params.reveal_hugo.width }}
-{{ if .Get "width" }}
-{{ $widthImage := mul ($widthPage) (div (float (.Get "width")) 100.0) }}
-{{ $widthContent = printf "%s%spx" "width:" (string $widthImage)}}
+{{ $height := "" }}
+{{ $width := "" }}
+{{ with .Get "height" }}
+  {{ $height = printf "height: %.0fpx;" (mul (float $.Site.Params.reveal_hugo.height) (div (float .) 100.0)) }}
 {{ end }}
-{{ if .Get "height" }}
-{{ $heightImage := mul ($heightPage) (div (float (.Get "height")) 100.0)}}
-{{ $heightContent = printf "%s%spx" "height:" (string $heightImage) }}
+{{ with .Get "width" }}
+  {{ $width = printf "width: %.0fpx;" (mul (float $.Site.Params.reveal_hugo.width) (div (float .) 100.0)) }}
 {{ end }}
-<figure class="{{ .Get "class" }}">
-    <img src="{{ .Get "src" }}" style="{{$heightContent}}; {{$widthContent}}; max-width: {{ with .Get "max-w" }}{{.}}{{ else }}95{{ end }}vw;max-height: {{ with .Get "max-h" }}{{.}}{{ else }}80{{end}}vh;object-fit: contain;" >
-    <figcaption> {{ .Get "caption" }} </figcaption>
-  </figure>
+{{ $caption := .Get "caption" }}
+<figure{{ with .Get "class" }} class="{{ . }}"{{ end }}>
+  <img src="{{ strings.TrimPrefix "/" (.Get "src") | relURL }}" alt="{{ .Get "alt" | default $caption }}" style="{{ printf "%s %s" $height $width | safeCSS }}">
+  {{ with $caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

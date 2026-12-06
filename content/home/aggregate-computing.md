@@ -5,82 +5,81 @@ weight = 2
 
 {{% vertical start %}}
 
-{{% slide preload=true background-iframe="waves.html" transition="zoom" background-color="black" %}}
+{{% slide background-iframe="waves.html" background-color="#132638" background-opacity="0.72" %}}
 
-# Aggregate Computing {.white-text}
-#### Programming the Aggregate! {.accent}
+# Aggregate computing
+### Programming collective behaviour
 
 ---
 
-# Super-Condensed Overview
-**{{% highlight c="Aggregate Computing" %}}** {{< fa fa arrow-right 2 >}} A {{% accent c="top-down" %}} *{{% highlight c="global to local" %}}* {{% accent c=functional %}} programming approach to express {{% accent c="self-organising" %}} collective behaviours
+# Aggregate computing at a glance
+Aggregate computing uses functional programs to express self-organising collective behaviour in terms of local interactions.
 
 
 {{% row %}}
 
-{{% fragment class="col" %}}  
-### Computational Field {.accent }
-{{< image height=50 src="/ac.png"  >}} 
+{{% fragment class="col" %}}
+### Computational fields {.accent}
+{{< image height=28 src="/ac.png"  >}}
 {{% /fragment %}}
 
-{{% fragment class="col" %}}  
-### Field Calculus {.accent }
-{{< image height=50 src="/high-level-examples.png"  >}} 
+{{% fragment class="col" %}}
+### Field calculus {.accent }
+{{< image height=28 src="/high-level-examples.png"  >}}
 {{% /fragment %}}
 
-{{% fragment class="col" %}}  
-### Composable API {.accent }
-{{< image height=50 src="/full-stack.png"  >}} 
+{{% fragment class="col" %}}
+### Composable APIs {.accent }
+{{< image height=28 src="/full-stack.png"  >}}
 {{% /fragment %}}
 
 {{% /row %}}
 
 
-**Reference:** J. Beal et al, {{% accent c="Aggregate Programming for the Internet of Things" %}}
+<p class="reference">J. Beal et al., <cite>Aggregate Programming for the Internet of Things</cite></p>
 
---- 
+---
 
 # Computational fields
 
-Distributed space-time data structure {{% accent c="$ \phi: D \rightarrow V $" %}}
+A distributed data structure over space and time, <math><mi>ϕ</mi><mo>:</mo><mi>D</mi><mo>→</mo><mi>V</mi></math>.
 {{% frag-list kind=ul %}}
-{{% frag-li %}} {{% accent c="E" %}}: a triple {{% accent c="$\langle\delta, t, p\rangle$" %}} – device {{% accent c="$\delta$" %}}, {{% highlight c="**firing**" %}} at time {{% accent c="$t$" %}} in position {{% accent c="$p$" %}} {{% /frag-li %}}  
-{{% frag-li %}} {{% accent c="Event domains D" %}}: a coherent set of events (devices cannot move too fast) {{% /frag-li %}}  
-{{% frag-li %}} {{%accent c=" field values V" %}}: any data values {{% /frag-li %}}
+{{% frag-li %}} An event <math><mo>⟨</mo><mi>δ</mi><mo>,</mo><mi>t</mi><mo>,</mo><mi>p</mi><mo>⟩</mo></math> records device <math><mi>δ</mi></math> firing at time <math><mi>t</mi></math> and position <math><mi>p</mi></math>. {{% /frag-li %}}
+{{% frag-li %}} **Event domain** <math><mi>D</mi></math> represents a coherent set of events, with bounded device motion. {{% /frag-li %}}
+{{% frag-li %}} **Field values** <math><mi>V</mi></math> can represent any data type. {{% /frag-li %}}
 {{% /frag-list %}}
 
 {{% row %}}
-{{% fragment class="col" %}}  
+{{% fragment class="col" %}}
 ### Constant
 {{< image height=20 src="/constant.png"  >}}
 {{% /fragment %}}
-{{% fragment class="col" %}}  
-### Input (Sensors)
+{{% fragment class="col" %}}
+### Sensor inputs
 {{< image height=20 src="/sensor.png"  >}}
 {{% /fragment %}}
-{{% fragment class="col" %}}   
-### Actuations
-{{< image height=20 src="/actuation.png"  >}} 
+{{% fragment class="col" %}}
+### Actuator outputs
+{{< image height=20 src="/actuation.png"  >}}
 {{% /fragment %}}
 
 {{% /row %}}
 
 ---
 
-# Main Constructs
-## Field calculus {.accent}
-{{% fragment %}} **{{% highlight c="Conceptually" %}}**: $ \phi \rightarrow \phi$ {{% /fragment %}}
+# Field calculus constructs
+Each construct transforms a computational field.
 {{% row %}}
-{{% fragment class="col" %}}  
-**Field Evolution**
-{{< image height=30 src="/rep.gif"  >}} 
+{{% fragment class="col" %}}
+**Field evolution**
+{{< image height=30 src="/rep.gif"  >}}
 ```scala
 def rep[X](init: => X)(evolution: X => X): X
 ```
 {{% /fragment %}}
-{{% fragment class="col" %}} 
-**Neighbourhood Interaction**
-{{< image height=30 src="/nbr-foldhood.png"  >}} 
+{{% fragment class="col" %}}
+**Neighbourhood interaction**
+{{< image height=30 src="/nbr-foldhood.png"  >}}
 ```scala
 def nbr[X](query: => X): X
 def foldhood[X]
@@ -89,8 +88,8 @@ def foldhood[X]
   (query: => X): X
 ```
 {{% /fragment %}}
-{{% fragment class="col" %}}  
-**Domain Partition**
+{{% fragment class="col" %}}
+**Domain partitioning**
 
 {{< image height=30 src="/branch.png"  >}}
 ```scala
@@ -102,45 +101,43 @@ def branch[X]
 {{% /fragment %}}
 {{% /row %}}
 
-{{% fragment %}} {{< fa thumbs-up >}}  {{% accent c="**Space-time Universal**" %}} {{% /fragment %}}  
-
-{{% fragment %}} {{< fa thumbs-up >}}  {{% accent c="**Global interpretation**" %}} {{% /fragment %}}  
+{{% fragment %}} Space-time universality and a global interpretation of local computation {{% /fragment %}}
 
 ---
 
-# Execution Model
-Proactive and Periodioc execution of **{{% accent c="rounds" %}}** 
+# Execution model
+Devices repeatedly execute local **rounds**.
 {{% row %}}
 {{% col %}}
 {{% frag-list kind="ol" %}}
-{{% frag-li "fade-in" "0" %}} 
-#### Context Acquisition {.highlight}
-- Sensors Data
-- Neighbourhood Information
+{{% frag-li "fade-in" "0" %}}
+#### Read the context {.highlight}
+- Sensor readings
+- Neighbour messages
 
 {{% /frag-li %}}
 
 {{% frag-li "fade-in" 1 %}}
-#### Program Evaluation {.highlight} 
--  **Export** Generation 
+#### Evaluate the program {.highlight}
+-  Produce an **export**
 {{% /frag-li %}}
-{{% frag-li "fade-in" 2 %}} 
-#### Context Action {.highlight}
-- **Export** Sharing
-- Actuations 
+{{% frag-li "fade-in" 2 %}}
+#### Act and communicate {.highlight}
+- Share the **export**
+- Actuator outputs
 {{% /frag-li %}}
 {{% /frag-list %}}
 {{% /col %}}
 {{% col class="r-stack" %}}
 
 {{% fragment class="fade-in" index="0" %}}
-{{< image height=30 src="/execution-steps-0.png" >}} 
+{{< image height=30 src="/execution-steps-0.png" >}}
 {{% /fragment %}}
 {{% fragment class="fade-in" index="1" %}}
-{{< image height=30 src="/execution-steps-1.png" >}} 
+{{< image height=30 src="/execution-steps-1.png" >}}
 {{% /fragment %}}
 {{% fragment class="fade-in" index="2" %}}
-{{< image height=30 src="/execution-steps-2.png" >}} 
+{{< image height=30 src="/execution-steps-2.png" >}}
 {{% /fragment %}}
 
 {{% /col %}}
@@ -148,78 +145,76 @@ Proactive and Periodioc execution of **{{% accent c="rounds" %}}**
 
 ---
 
-# What can we do with Aggregate Computing? # {.r-fit-text}
-## Collective pattern {.accent } 
+# Collective patterns
 
 {{% row %}}
 {{% fragment class="col" %}}
 #### Gradient Cast
 {{< image height=30 src="/network-downstream2.png"  >}}
-Broadcast information from *sink* nodes
+Broadcast information from source nodes
 {{% /fragment %}}
 
 {{% fragment class="col" %}}
 #### Data collection
 {{< image height=30 src="/network-upstream.png"  >}}
-Collect data into *sink* nodes
+Collect data at sink nodes
 {{% /fragment %}}
 
 {{% fragment class="col" %}}
-#### Sparse Choice
+#### Sparse choice
 {{< image height=30 src="/network-candidates.png"  >}}
 Distributed leader election
 {{% /fragment %}}
 
 {{% /row %}}
 
-{{% fragment %}} {{< fa thumbs-up >}}  {{% accent c="**Self-organising blocks**" %}} {{% /fragment %}}  
+{{% fragment %}} Self-organising building blocks {{% /fragment %}}
 
 ---
 
-# What can we do with Aggregate Computing? # {.r-fit-text}
-## Relevant examples {.accent }
+# Aggregate computing in practice
 
 {{% row %}}
 {{% fragment class="col" %}}
-#### Crowd Engineering
-{{% highlight c="High-Level API" %}}
-{{% youtube 606ObQwQuaE %}}
+#### Crowd engineering
+{{% highlight c="High-level API" %}}
+{{< talk-video "606ObQwQuaE" "Crowd engineering" >}}
 {{% /fragment %}}
 
 {{% fragment class="col" %}}
-#### Distributed Resilient Sensing
+#### Resilient distributed sensing
 {{% highlight c="SCR pattern" %}}
-{{% youtube 1RzAwaGKspg %}}
+{{< talk-video "1RzAwaGKspg" "Resilient distributed sensing" >}}
 {{% /fragment %}}
 
 {{% fragment class="col" %}}
 
-#### Concurrent Activities
-{{% highlight c="Aggregate Processess" %}}
-{{% youtube nWLaglM0EkY %}}
+#### Concurrent activities
+{{% highlight c="Aggregate processes" %}}
+{{< talk-video "nWLaglM0EkY" "Concurrent activities" >}}
 {{% /fragment %}}
 
 {{% /row %}}
 
 ---
 
-# Why Aggregate Computing?
+# Tools and guarantees
 {{% frag-list kind="ul" %}}
 
-{{% frag-li %}} {{% accent c="**Is practical!**" %}} {{% /frag-li %}}
-{{% frag-list kind="ul" %}} 
-{{% frag-li %}} Programming Languages: [ScaFi](https://scafi.github.io/), [Protelis](http://protelis.github.io/), [FCPP](https://fcpp.github.io/) {{% /frag-li %}}
-{{% frag-li %}} Simulation Framework: [Alchemist](http://alchemistsimulator.github.io/) {{% /frag-li %}}
-{{% frag-li %}} Fast prototyping: [Playground](https://scafi.github.io/web) {{% /frag-li %}}
+{{% frag-li %}} **Tools for implementation and prototyping** {{% /frag-li %}}
+{{% frag-list kind="ul" %}}
+{{% frag-li %}} Programming languages: [ScaFi](https://scafi.github.io/), [Protelis](http://protelis.github.io/), [FCPP](https://fcpp.github.io/) {{% /frag-li %}}
+{{% frag-li %}} Simulation: [Alchemist](http://alchemistsimulator.github.io/) {{% /frag-li %}}
+{{% frag-li %}} Rapid prototyping: [Playground](https://scafi.github.io/web) {{% /frag-li %}}
 
-{{% /frag-list %}} 
-{{% frag-li %}} {{% accent c="**Relevant properties have been proven!**" %}} {{% /frag-li %}}
-{{% frag-list kind="ul" %}} 
-{{% frag-li %}} [Self-stabilization](https://ieeexplore.ieee.org/document/7306598) {{% /frag-li %}}
-{{% frag-li %}} [Time-space universality](https://link-springer-com.ezproxy.unibo.it/chapter/10.1007/978-3-319-92408-3_1) {{% /frag-li %}}
-{{% frag-li %}} [Eventual Consistency](https://ieeexplore.ieee.org/abstract/document/7774387/) {{% /frag-li %}}
+{{% /frag-list %}}
+{{% frag-li %}} **Formal results** {{% /frag-li %}}
+{{% frag-list kind="ul" %}}
+{{% frag-li %}} [Self-stabilisation](https://ieeexplore.ieee.org/document/7306598) {{% /frag-li %}}
+{{% frag-li %}} [Time-space universality](https://link.springer.com/chapter/10.1007/978-3-319-92408-3_1) {{% /frag-li %}}
+{{% frag-li %}} [Eventual consistency](https://ieeexplore.ieee.org/abstract/document/7774387/) {{% /frag-li %}}
 
-{{% /frag-list %}} 
+{{% /frag-list %}}
 {{% /frag-list %}}
 
 {{% vertical end %}}

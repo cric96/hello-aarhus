@@ -1,5 +1,11 @@
 {{ $_hugo_config := `{ "version": 1 }` }}
-{{ $tag := .Get "kind" }}
-{{ if eq $tag "ul"}} <ul class={{.Get "class" }}> {{ else if eq $tag "ol" }} <ol class={{.Get "class" }}> {{end}}
+{{ $class := .Get "class" }}
+{{ if eq (.Get "kind") "ol" }}
+<ol{{ with $class }} class="{{ . }}"{{ end }}>
 {{ .Inner }}
-{{ if eq $tag "ul"}} </ul> {{ else if eq $tag "ol" }} </ol> {{end}}
+</ol>
+{{ else }}
+<ul{{ with $class }} class="{{ . }}"{{ end }}>
+{{ .Inner }}
+</ul>
+{{ end }}
