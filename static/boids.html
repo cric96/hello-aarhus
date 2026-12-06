@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Flocking simulation</title>
   <style>
     body { margin: 0; background: #f7f8fa; }
-    #background { height: 100vh; }
+    #background { position: fixed; inset: 0; overflow: hidden; }
   </style>
 </head>
 <body>
@@ -14,19 +15,22 @@
   <script src="vendor/vanta/vanta.birds.min.js"></script>
   <script>
     if (window.VANTA && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      VANTA.BIRDS({
-        el: "#background",
+      const background = document.getElementById("background");
+      const animation = VANTA.BIRDS({
+        el: background,
         mouseControls: false,
         touchControls: false,
         gyroControls: false,
         backgroundColor: 0xf7f8fa,
-        color1: 0x92b5c5,
-        color2: 0xb9d8d1,
-        quantity: 3,
-        wingSpan: 22,
+        color1: 0x859900,
+        color2: 0xcb4b16,
+        colorMode: "lerp",
+        quantity: 5,
+        wingSpan: 40,
         speedLimit: 2,
         separation: 45
       });
+      new ResizeObserver(() => animation.resize()).observe(background);
     }
   </script>
 </body>

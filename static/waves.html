@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Animated dots</title>
   <style>
     body { margin: 0; background: #222222; }
-    #background { height: 100vh; }
+    #background { position: fixed; inset: 0; overflow: hidden; }
   </style>
 </head>
 <body>
@@ -14,8 +15,9 @@
   <script src="vendor/vanta/vanta.dots.min.js"></script>
   <script>
     if (window.VANTA && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      VANTA.DOTS({
-        el: "#background",
+      const background = document.getElementById("background");
+      const animation = VANTA.DOTS({
+        el: background,
         color: 0x2aa198,
         showLines: false,
         spacing: 10.00,
@@ -23,6 +25,7 @@
         scaleMobile: 0.50,
         color2: 0x222222
       });
+      new ResizeObserver(() => animation.resize()).observe(background);
     }
   </script>
 </body>

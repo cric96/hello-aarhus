@@ -2,10 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Animated waves</title>
   <style>
     body { margin: 0; background: #121220; }
-    #background { height: 100vh; }
+    #background { position: fixed; inset: 0; overflow: hidden; }
   </style>
 </head>
 <body>
@@ -14,13 +15,15 @@
   <script src="vendor/vanta/vanta.waves.min.js"></script>
   <script>
     if (window.VANTA && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      VANTA.WAVES({
-        el: "#background",
+      const background = document.getElementById("background");
+      const animation = VANTA.WAVES({
+        el: background,
         color: 0x121220,
         scale: 1.00,
         scaleMobile: 1.00,
         zoom: 0.65
       });
+      new ResizeObserver(() => animation.resize()).observe(background);
     }
   </script>
 </body>
